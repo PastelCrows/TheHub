@@ -1,0 +1,15 @@
+{
+  "required": false,
+  "package": "hubcobblebase.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "_note": "require:0. Both injectors target constants in a specific Cobblebase build; if a future release changes them the fix should quietly find nothing rather than fail the launch.",
+  "mixins": [
+    "GrowthAuraMixin",
+    "PastureRangeDefaultMixin",
+    "JobCooldownDefaultsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

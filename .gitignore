@@ -37,3 +37,4 @@ test-server/
 
 # Generated icon renders (rebuildable from tools/build_instance_icons.py)
 tools/_icons/
+.aider*

@@ -88,6 +88,78 @@ PROFILES = {
         "mod_deps": [],
         "expect": ["hubchunkyfix/ChunkyReady.class", "hubchunkyfix/HubChunkyFix.class"],
     },
+    "hubtypesheet": {
+        "src": "mod-src-typesheet",
+        "instance": "Cobblemon NeoForge",
+        # Fight or Flight IS on the classpath: the mixin names MoveSlotsRender as a real class
+        # rather than a string, and TypeSheet calls Cobblemon's ElementalTypes.all().
+        "mod_deps": ["fightorflight-neoforge-*.jar", "Cobblemon-neoforge-*.jar",
+                     "architectury-*-neoforge.jar", "kotlinforforge-*.jar"],
+        "expect": ["hubtypesheet/TypeSheet.class", "hubtypesheet/HubTypeSheet.class"],
+    },
+    "hubmoveweight": {
+        "src": "mod-src-moveweight",
+        "instance": "Cobblemon NeoForge",
+        # Mega Showdown is NOT on the classpath: the mixin names it via @Mixin(targets=...)
+        # as a string, so the build does not break when that mod updates, and the fix is a
+        # no-op rather than a hard failure if it is ever removed.
+        "mod_deps": [],
+        "expect": ["hubmoveweight/HubMoveWeight.class"],
+    },
+    "hubraidtypes": {
+        "src": "mod-src-raidtypes",
+        "instance": "Cobblemon NeoForge",
+        # Cobblemon only, for ElementalTypes. Raid Dens is targeted by string.
+        "mod_deps": ["Cobblemon-neoforge-*.jar", "architectury-*-neoforge.jar",
+                     "kotlinforforge-*.jar"],
+        "expect": ["hubraidtypes/TypeStrip.class", "hubraidtypes/HubRaidTypes.class"],
+    },
+    "hubnospin": {
+        "src": "mod-src-nospin",
+        "instance": "Cobblemon NeoForge",
+        "mod_deps": [],
+        "expect": ["hubnospin/HubNoSpin.class"],
+    },
+    "hubapidrift": {
+        "src": "mod-src-apidrift",
+        "instance": "Cobblemon NeoForge",
+        "mod_deps": ["Cobblemon-neoforge-*.jar", "architectury-*-neoforge.jar",
+                     "kotlinforforge-*.jar"],
+        "expect": ["hubapidrift/HubApiDrift.class"],
+    },
+    "hubcobblebase": {
+        "src": "mod-src-cobblebase",
+        "instance": "Cobblemon NeoForge",
+        # Targets Cobblebase's own classes by string, so only the loader deps are needed to
+        # compile - no Cobblemon API types appear in the mixin.
+        "mod_deps": ["cobblebase-neoforge-*.jar", "kotlinforforge-*.jar"],
+        "expect": ["hubcobblebase/HubCobblebase.class"],
+    },
+    "hubregdumpneo": {
+        "src": "mod-src-regdump-neo",
+        # Installed per-instance on demand rather than everywhere: it only needs to run once
+        # per pack to produce that pack's registry dump.
+        "instance": "The Hub",
+        # Pure reflection - no Minecraft class is referenced at compile time, which is also why
+        # one source serves both mappings.
+        "mod_deps": [],
+        "expect": ["hubregdumpneo/HubRegDumpNeo.class"],
+    },
+    "hublure": {
+        "src": "mod-src-lure",
+        "instance": "Cobblemon NeoForge",
+        # Cobblemon IS on the classpath here, unlike most profiles: this mod calls its spawner
+        # API directly (PokeSnackSpawnerFactory, FixedAreaSpawner, SpawnCause) rather than
+        # targeting it by string through a mixin, so the real types are needed to compile.
+        # That also means a Cobblemon update can break the BUILD rather than failing silently
+        # at runtime, which for once is the preferable direction.
+        "mod_deps": ["Cobblemon-neoforge-*.jar", "architectury-*-neoforge.jar",
+                     "kotlinforforge-*.jar"],
+        # No BlockEntity: BlockEntityType.BlockEntitySupplier is package-private in the 1.21.1
+        # srg jar, so its Builder cannot be called from outside Minecraft. LureBlock uses
+        # scheduled ticks instead, which is deterministic AND persisted - see its javadoc.
+        "expect": ["hublure/HubLure.class", "hublure/LureBlock.class"],
+    },
     "hubclientperf": {
         "src": "mod-src-clientperf",
         "instance": "Cobblemon NeoForge",
@@ -97,7 +169,15 @@ PROFILES = {
         "expect": ["hubclientperf/HubClientPerf.class"],
     },
 }
-PROFILE = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in PROFILES else "pocketquests"
+# A misspelled profile used to fall through to "pocketquests" and report BUILD OK, having
+# built and installed a completely different mod - `build_mod.py apidrift` instead of
+# `hubapidrift` silently rebuilt PocketQuests into The Hub and said nothing. Same silent
+# false-pass shape as the two test_server.py defects: the run succeeds, on the wrong subject.
+if len(sys.argv) > 1 and sys.argv[1] not in PROFILES:
+    sys.stderr.write("unknown profile %r" % sys.argv[1] + chr(10)
+                     + "known profiles: " + ", ".join(sorted(PROFILES)) + chr(10))
+    raise SystemExit(2)
+PROFILE = sys.argv[1] if len(sys.argv) > 1 else "pocketquests"
 _P = PROFILES[PROFILE]
 SRC = os.path.join(os.path.dirname(HERE), _P["src"])
 INST = os.path.join(PRISM, "instances", _P["instance"])
@@ -321,8 +401,12 @@ def main():
     # jar whose other three configs pointed at classes that were not in it.
     toml_text = z.read("META-INF/neoforge.mods.toml").decode("utf-8")
     configs = re.findall(r'config="([^"]+)"', toml_text)
+    # The toml is the authority on what the mod declares. Defaulting to
+    # "<profile>.mixins.json" when it declares none assumed every mod here has mixins, so a
+    # mixin-free mod could never report BUILD OK - hubregdumpneo is pure reflection with no
+    # mixins at all and was failing verification for a config it correctly does not ship.
     if not configs:
-        configs = ["%s.mixins.json" % PROFILE]
+        print("   no [[mixins]] declared - nothing to verify")
     ok = True
     for cfg in configs:
         if cfg not in names:

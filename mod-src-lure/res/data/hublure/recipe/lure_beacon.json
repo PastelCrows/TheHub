@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GAG",
+    "BLB",
+    "GAG"
+  ],
+  "key": {
+    "G": { "tag": "c:ingots/gold" },
+    "A": { "tag": "c:gems/amethyst" },
+    "B": { "item": "cobblemon:poke_bait" },
+    "L": { "item": "cobblemon:lure_ball" }
+  },
+  "result": {
+    "id": "hublure:lure_beacon"
+  }
+}

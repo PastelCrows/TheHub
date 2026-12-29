@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "package": "hubraidtypes.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "_note": "required:false and string targets - Raid Dens ships Jade and WTHIT integrations separately, so either class may be absent depending on which tooltip mod is installed. A missing target must be a skipped mixin, not a failed launch.",
+  "mixins": [
+    "JadeComponentsMixin",
+    "WthitComponentsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

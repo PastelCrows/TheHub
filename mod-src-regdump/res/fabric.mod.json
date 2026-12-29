@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "hubregdump",
+  "version": "1.0.0",
+  "name": "Hub Registry Dump",
+  "description": "Writes every registry the server synced to this client into hubregdump/, to find out what a server-side pack actually contains. Client-side only; reads nothing, sends nothing, changes no gameplay.",
+  "authors": ["PastelCrows"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["hubregdump.HubRegDump"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": ">=1.21 <1.22",
+    "java": ">=21"
+  }
+}

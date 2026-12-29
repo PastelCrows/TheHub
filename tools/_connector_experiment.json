@@ -1,0 +1,135 @@
+{
+  "added": [
+    {
+      "file": "connector-2.0.0-beta.17+1.21.1-full.jar",
+      "sha1": "15e652d3628b1bcb644b93576fcab154496f770a"
+    },
+    {
+      "file": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+      "sha1": "1fe1ca9f440cd30c86186e42505694b70ececc11"
+    },
+    {
+      "file": "modernlights-3.0.0+1.21-beta1.jar",
+      "sha1": "dfe909e9dcb7896697a34d70c5c602e43a61463f"
+    },
+    {
+      "file": "pokeblocks-1.5.0-1.21.1.jar",
+      "sha1": "a767426171b3085775b57bfd53b66fe7fa6edd88"
+    },
+    {
+      "file": "cobblecuisine-2.2.0-1.8.4-alpha1.jar",
+      "sha1": "e380d1d9495f9ae30e3534eed3b7cd8f8e05689a"
+    },
+    {
+      "file": "LumyMon-0.6.6.jar",
+      "sha1": "983104ced5cadd78d75a3c512bd68d486e59f82f"
+    },
+    {
+      "file": "casinorocket-1.0.0.jar",
+      "sha1": "d3fb8c07096f7ecdda3f7d0090041fbe7e7316e5"
+    },
+    {
+      "file": "casino-rocket-additions-1.0.2.jar",
+      "sha1": "a98c5d45cadf43e002e5641651092296886809b5"
+    },
+    {
+      "file": "CobblePCEnhanced-1.7.5.jar",
+      "sha1": "5939d9091fc3c787f2821c759a2ed7ecac6ece9e"
+    },
+    {
+      "file": "moar-concrete-1.3.1.jar",
+      "sha1": "541410660ff1198e24b99e007267a7ec256498e2"
+    },
+    {
+      "file": "megastorm-1.6.0.jar",
+      "sha1": "5eda9a678fdcbe280902a1f065de765b3479ef48"
+    },
+    {
+      "file": "terracotta-stairs-1.1.jar",
+      "sha1": "0adc4466a0373961c5192a519781e6cb2ece8e29"
+    },
+    {
+      "file": "camping-fabric-1.21.1-2.1.4+kewz.nobackpackkey.jar",
+      "sha1": "3b413f8ccb1a76597afc454749fcc543f8b1140e"
+    },
+    {
+      "file": "CobbleverseBadges-1.3.jar",
+      "sha1": "8e213de6013b6a58485ba8ddfcff5c91b3beb41d"
+    },
+    {
+      "file": "conveyor-belts-[MC1.21.1]-1.9.4.jar",
+      "sha1": "be848464013745434e5e089937e08f9859e9d9d7"
+    },
+    {
+      "file": "fais-mythical-monstrosities-0.1.8.3+kewz.noreload1.jar",
+      "sha1": "4762b082ffb55c7852a4e2dd4e79a8fd85febd27"
+    },
+    {
+      "file": "villager-news-addon-port-1.3.5+1.21.1-kewz.lines11.jar",
+      "sha1": "b9a24f28d13946444ba24407472f49180318788b"
+    },
+    {
+      "file": "playingcards-fabric-1.21.1-2.0.2 (1).jar",
+      "sha1": "0cc798bca5153e362a2fda7a418d25cb41ee266e"
+    },
+    {
+      "file": "cobblecoop-1.5.1-fabric+kewz.cd181.jar",
+      "sha1": "ed3bcf26d82977b0f06c62ad3f21bab2f9483b0c"
+    },
+    {
+      "file": "cobblemon-battle-positions-1.1.3.jar",
+      "sha1": "2edbf7224a689b3463327f2970b481fd8e4ceae8"
+    },
+    {
+      "file": "cobbledollars-villagers-overhaul-rca-fabric-0.4.0+kewz.cd181.vf4.jar",
+      "sha1": "35bbad71d480ac9425560a54b38d948458f4399e"
+    },
+    {
+      "file": "ultro_personalitytest-0.0.5-1.8.1-A+kewz.initfix1.jar",
+      "sha1": "2b58b2e4c3cff6c6ca9a8b2bbb7b34eaeb5ec0b1"
+    },
+    {
+      "file": "cobblemon_beams-fabric-1.1.0+kewz.fabric1.jar",
+      "sha1": "257451efb5ebef4c38b2d11f504bb75c964cd8ce"
+    },
+    {
+      "file": "ImmersiveThunder-1.21.1+1.2.2.jar",
+      "sha1": "65f516942f0106865f24174b21da07202ec6e4c6"
+    },
+    {
+      "file": "cobblemon-additions-4.3.0.jar",
+      "sha1": "bede157e2378d44434d39514fbcbabfcba72a0f7"
+    },
+    {
+      "file": "pokebelt-0.1.3+kewz.catchname1.jar",
+      "sha1": "893d01dd63748ee463c2fa78c72d3e1fe828462a"
+    },
+    {
+      "file": "nethermap-4.0.0-1.21.1 (1).jar",
+      "sha1": "4a4849b36757a268253a3a87b4a02b60f59816a6"
+    },
+    {
+      "file": "lavender-0.1.15+1.21+kewz.idleoverlay1.nullplayer1.jar",
+      "sha1": "c05b7b33bb5e4b0f63d8dc6c973a5bf26b4a7503"
+    },
+    {
+      "file": "catchrate-display-fabric-2.12.3+kewz.grav2.kit1.jar",
+      "sha1": "ad4ddedd192dde5451c1df86e30db52c7ad32e74"
+    },
+    {
+      "file": "cobblemon-battle-extras-fabric-1.13.45+kewz.1.8.stage3.cd181.sheetfix1.sheetfix2.sheetfix3.spec1.tip2.jar",
+      "sha1": "a31229d08a10ec6d4fe88fc2917cec58b005904c"
+    },
+    {
+      "file": "grassiergrass-fabric-1.4.5+mc1.21.1+kewz.drawbatch1.jar",
+      "sha1": "b58610b483d66383a7f8891fc705e95670f903e8"
+    }
+  ],
+  "retired": [
+    "catchrate-display-neoforge-2.12.3.jar",
+    "cobblemon-battle-extras-neoforge-1.13.45.jar",
+    "grassiergrass-neoforge-1.4.5+mc1.21.1.jar"
+  ],
+  "notes": [],
+  "unprovided": []
+}

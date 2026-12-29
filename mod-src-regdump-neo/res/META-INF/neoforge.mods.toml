@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="hubregdumpneo"
+version="1.0.0"
+displayName="Hub Registry Dump (NeoForge)"
+description="Writes every registry this client knows into hubregdump/, so each NeoForge instance has its own authority to audit against. The Fabric sibling captured Kewz's server; his registry shares almost no namespaces with The Hub's mods, so a loot or content audit there needs a dump taken from that pack. Client-side only, reads nothing, sends nothing."
+
+[[dependencies.hubregdumpneo]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="CLIENT"

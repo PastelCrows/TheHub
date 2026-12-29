@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="hubtypesheet"
+version="1.0.0"
+displayName="Hub Type Sheet Fix"
+description="Fight or Flight hardcodes the elemental type sprite sheet as 648px wide (18 icons), which is only correct for vanilla Cobblemon. Gravels Extended Battles ships a 1116px sheet with 31 types, so every type icon in the move-slots HUD samples the wrong UVs. This derives the width from the type registry. A port of Kewz's sheetfix, which hardcoded 1116."
+
+[[mixins]]
+config="hubtypesheet.mixins.json"
+
+[[dependencies.hubtypesheet]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.hubtypesheet]]
+modId="cobblemon"
+type="required"
+versionRange="[1.8,1.9)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.hubtypesheet]]
+modId="fightorflight"
+type="required"
+versionRange="[0.11,)"
+ordering="AFTER"
+side="BOTH"

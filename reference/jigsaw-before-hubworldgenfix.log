@@ -1,0 +1,306 @@
+[07Nov2026 18:20:34.822] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 21.1.265, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --nogui]
+[07Nov2026 18:20:34.829] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Microsoft OpenJDK 64-Bit Server VM 21.0.7+6-LTS
+[07Nov2026 18:20:34.831] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.7 by Microsoft; OS Windows 10 arch amd64 version 10.0
+[07Nov2026 18:20:35.298] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[07Nov2026 18:20:35.419] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/Fejcr/Desktop/Custom%20Games/Minecraft%20Hub/test-server/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%2373!/ Service=ModLauncher Env=SERVER
+[07Nov2026 18:20:36.063] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "server-1.21.1-20240808.144430-srg.jar" [locator: production server provider +net.neoforged:neoforge:21.1.265:server]
+[07Nov2026 18:20:36.132] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.265-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[libraries\net\neoforged\neoforge\21.1.265\neoforge-21.1.265-universal.jar]], reader: mod manifest]
+[07Nov2026 18:20:36.162] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "accessories-neoforge-1.1.0-beta.54+1.21.1.jar" [locator: {mods folder locator at C:\Users\Fejcr\Desktop\Custom Games\Minecraft Hub\test-server\mods}, reader: mod manifest]
+[07Nov2026 18:20:36.180] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "architectury-13.0.11-neoforge.jar" [locator: {mods folder locator at C:\Users\Fejcr\Desktop\Custom Games\Minecraft Hub\test-server\mods}, reader: mod manifest]
+[07Nov2026 18:20:36.229] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "chipped-neoforge-1.21.1-4.0.2.jar" [locator: {mods folder locator at C:\Users\Fejcr\Desktop\Custom Games\Minecraft Hub\test-server\mods}, reader: mod manifest]
+[07Nov2026 18:20:36.289] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Cobblemon-neoforge-1.8.4+1.21.1.jar" [locator: {mods folder locator at C:\Users\Fejcr\Desktop\Custom Games\Minecraft Hub\test-server\mods}, reader: mod manifest]
+[07Nov2026 18:20:36.304] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Corgilib-NeoForge-1.21.1-5.0.0.10.jar" [locator: {mods folder locator at C:\Users\Fejcr\Desktop\Custom Games\Minecraft Hub\test-server\mods}, reader: mod manifest]
+[07Nov2026 18:20:36.318] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "GlitchCore-neoforge-1.21.1-2.1.0.2.jar" [locator: {mods folder locator at C:\Users\Fejcr\Desktop\Custom Games\Minecraft Hub\test-server\mods}, reader: mod manifest]
+[07Nov2026 18:20:36.333] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlinforforge-5.12.0-all.jar" [locator: {mods folder locator at C:\Users\Fejcr\Desktop\Custom Games\Minecraft Hub\test-server\mods}, reader: mod manifest]
+[07Nov2026 18:20:36.351] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "legendarymonuments-neoforge-1.21.1-8.2-Keep-Fighting.jar" [locator: {mods folder locator at C:\Users\Fejcr\Desktop\Custom Games\Minecraft Hub\test-server\mods}, reader: mod manifest]
+[07Nov2026 18:20:36.367] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "lithostitched-1.8.1-neoforge-21.1.jar" [locator: {mods folder locator at C:\Users\Fejcr\Desktop\Custom Games\Minecraft Hub\test-server\mods}, reader: mod manifest]
+[07Nov2026 18:20:36.385] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mega_showdown-neoforge-1.3.3+1.8.4+1.21.1-release.jar" [locator: {mods folder locator at C:\Users\Fejcr\Desktop\Custom Games\Minecraft Hub\test-server\mods}, reader: mod manifest]
+[07Nov2026 18:20:36.400] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar" [locator: {mods folder locator at C:\Users\Fejcr\Desktop\Custom Games\Minecraft Hub\test-server\mods}, reader: mod manifest]
+[07Nov2026 18:20:36.411] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "resourcefullib-neoforge-1.21-3.0.12.jar" [locator: {mods folder locator at C:\Users\Fejcr\Desktop\Custom Games\Minecraft Hub\test-server\mods}, reader: mod manifest]
+[07Nov2026 18:20:36.436] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "TerraBlender-neoforge-1.21.1-4.1.0.8.jar" [locator: {mods folder locator at C:\Users\Fejcr\Desktop\Custom Games\Minecraft Hub\test-server\mods}, reader: mod manifest]
+[07Nov2026 18:20:37.001] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 25 dependencies adding them to mods collection
+[07Nov2026 18:20:37.002] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest]
+[07Nov2026 18:20:37.002] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "yabn-1.0.3.jar" [parent: resourcefullib-neoforge-1.21-3.0.12.jar, locator: jarinjar]
+[07Nov2026 18:20:37.002] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "gson-0.1.5.1.jar" [parent: owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar, locator: jarinjar]
+[07Nov2026 18:20:37.002] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-api-base-0.4.42+d1308dedd1.jar" [parent: owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar, locator: jarinjar, reader: mod manifest]
+[07Nov2026 18:20:37.003] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlinx-coroutines-jdk8-1.11.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[07Nov2026 18:20:37.003] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "jankson-0.1.5.1.jar" [parent: owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar, locator: jarinjar]
+[07Nov2026 18:20:37.003] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "mongodb-driver-sync-4.10.2.jar" [parent: Cobblemon-neoforge-1.8.4+1.21.1.jar, locator: jarinjar]
+[07Nov2026 18:20:37.003] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.265.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest]
+[07Nov2026 18:20:37.005] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "json5-java-3.0.0.jar" [parent: apollib-1.2.0-neoforge-21.1.jar, locator: jarinjar]
+[07Nov2026 18:20:37.005] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlin-stdlib-jdk7-2.4.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[07Nov2026 18:20:37.006] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlin-stdlib-jdk8-2.4.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[07Nov2026 18:20:37.006] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "thedarkcolour.kfflang-5.12.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar, reader: mod manifest]
+[07Nov2026 18:20:37.006] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "thedarkcolour.kfflib-5.12.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar, reader: mod manifest]
+[07Nov2026 18:20:37.006] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlinx-serialization-core-jvm-1.11.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[07Nov2026 18:20:37.007] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "apollib-1.2.0-neoforge-21.1.jar" [parent: lithostitched-1.8.1-neoforge-21.1.jar, locator: jarinjar, reader: mod manifest]
+[07Nov2026 18:20:37.007] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "thedarkcolour.kffmod-5.12.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar, reader: mod manifest]
+[07Nov2026 18:20:37.007] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlin-stdlib-2.4.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[07Nov2026 18:20:37.007] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlin-reflect-2.4.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[07Nov2026 18:20:37.007] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlinx-serialization-json-jvm-1.11.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[07Nov2026 18:20:37.008] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "bytecodecs-1.1.2.jar" [parent: resourcefullib-neoforge-1.21-3.0.12.jar, locator: jarinjar]
+[07Nov2026 18:20:37.008] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "netty-0.1.4.1.jar" [parent: owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar, locator: jarinjar]
+[07Nov2026 18:20:37.008] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlinx-coroutines-core-jvm-1.11.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[07Nov2026 18:20:37.008] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "mongodb-driver-core-4.10.2.jar" [parent: Cobblemon-neoforge-1.8.4+1.21.1.jar, locator: jarinjar]
+[07Nov2026 18:20:37.008] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "endec-0.1.8.1.jar" [parent: owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar, locator: jarinjar]
+[07Nov2026 18:20:37.008] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "jankson-1.2.2.jar" [parent: owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar, locator: jarinjar]
+[07Nov2026 18:20:37.013] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Accessories 1.1.0-beta.54+1.21.1 (accessories)
+		Apollib 1.2.0 (apollib)
+		Architectury 13.0.11 (architectury)
+		Chipped 4.0.2 (chipped)
+		Cobblemon 1.8.4+1.21.1 (cobblemon)
+		Cobblemon: Mega Showdown 1.3.3+1.8.4+1.21.1-release (mega_showdown)
+		CorgiLib 5.0.0.10 (corgilib)
+		Forgified Fabric API Base 0.4.42+d1308dedd1 (fabric_api_base)
+		GlitchCore 2.1.0.2 (glitchcore)
+		Kotlin For Forge 5.12.0 (kotlinforforge)
+		Legendary Monuments 8.1-Love-for-All (legendarymonuments)
+		Lithostitched 1.8.1 (lithostitched)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.265 (neoforge)
+		oωo 0.12.15.6-beta.1+1.21 (owo)
+		Resourceful Lib 3.0.12 (resourcefullib)
+		TerraBlender 4.1.0.8 (terrablender)
+[07Nov2026 18:20:38.366] [main/INFO] [mixin/]: Compatibility level set to JAVA_18
+[07Nov2026 18:20:38.369] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[07Nov2026 18:20:38.443] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [--nogui]
+[07Nov2026 18:20:38.588] [main/WARN] [mixin/]: Reference map 'legendarymonuments.refmap.json' for legendarymonuments.mixins.json could not be read. If this is a development environment you can ignore this message
+[07Nov2026 18:20:38.589] [main/WARN] [mixin/]: Reference map 'terrablender.refmap.json' for terrablender.mixins.json could not be read. If this is a development environment you can ignore this message
+[07Nov2026 18:20:38.589] [main/WARN] [mixin/]: Reference map 'terrablender.refmap.json' for terrablender_neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[07Nov2026 18:20:38.590] [main/WARN] [mixin/]: Reference map 'glitchcore.refmap.json' for glitchcore.mixins.json could not be read. If this is a development environment you can ignore this message
+[07Nov2026 18:20:38.590] [main/WARN] [mixin/]: Reference map 'glitchcore.refmap.json' for glitchcore.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[07Nov2026 18:20:38.609] [main/WARN] [mixin/]: Reference map '' for accessories-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[07Nov2026 18:20:38.615] [main/WARN] [mixin/]: Reference map '' for accessories-forge.mixins.json could not be read. If this is a development environment you can ignore this message
+[07Nov2026 18:20:40.180] [main/WARN] [mixin/]: Error loading class: juuxel/adorn/block/variant/BlockVariantSets (java.lang.ClassNotFoundException: juuxel.adorn.block.variant.BlockVariantSets)
+[07Nov2026 18:20:40.181] [main/WARN] [mixin/]: @Mixin target juuxel.adorn.block.variant.BlockVariantSets was not found mixins.cobblemon-common.json:invoker.AdornRegisterInvoker from mod cobblemon
+[07Nov2026 18:20:40.845] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[07Nov2026 18:20:55.320] [modloading-worker-0/INFO] [LegendaryMonuments/]: Initializing LegendaryMonuments on NeoForge
+[07Nov2026 18:20:55.409] [modloading-worker-0/INFO] [owo/]: blod: he her
+[07Nov2026 18:20:55.434] [modloading-worker-0/INFO] [LegendaryMonuments/]: Registered Block Entities for legendarymonuments
+[07Nov2026 18:20:55.500] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.265, for MC 1.21.1
+[07Nov2026 18:20:55.709] [modloading-worker-0/INFO] [LegendaryMonuments/]: LegendaryMonuments NeoForge wiring complete — awaiting lifecycle events
+[07Nov2026 18:20:56.739] [modloading-worker-0/INFO] [thedarkcolour.kotlinforforge.neoforge.test.KotlinForForge/]: Kotlin For Forge Enabled!
+[07Nov2026 18:20:56.789] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Booting LaxPermissionValidator, permissions will be checked using Minecrafts permission level system, see https://minecraft.wiki/w/Permission_level
+[07Nov2026 18:20:56.795] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Launching Cobblemon 1.8.4 
+[07Nov2026 18:20:56.797] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Booting ForgePermissionApiPermissionValidator, player permissions will be checked using MinecraftForge' PermissionAPI, non player command sources will use Minecraft' permission level system, see https://docs.minecraftforge.net/en/latest/ and https://minecraft.fandom.com/wiki/Permission_level
+[07Nov2026 18:20:58.257] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Starting the Best Spawner...
+[07Nov2026 18:20:58.280] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 7 spawning condition types.
+[07Nov2026 18:20:58.332] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 6 spawnable position types.
+[07Nov2026 18:20:58.379] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 4 spawn detail types.
+[07Nov2026 18:21:01.191] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Running LegendaryMonuments common init (RegisterEvent/BLOCK)
+[07Nov2026 18:21:01.194] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Initializing LegendaryMonuments common module
+[07Nov2026 18:21:01.471] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registering Distortion World dimension
+[07Nov2026 18:21:01.473] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registering Hall of Origin void dimension
+[07Nov2026 18:21:01.474] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registering Reawakening Sanctum void dimension
+[07Nov2026 18:21:01.481] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registered Distortion World chunk generator
+[07Nov2026 18:21:01.483] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registered footprint feature
+[07Nov2026 18:21:01.485] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registered stake feature
+[07Nov2026 18:21:01.486] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registered Ilex Shrine feature
+[07Nov2026 18:21:01.487] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registered cosmic dust feature
+[07Nov2026 18:21:01.489] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registered DynaTree feature
+[07Nov2026 18:21:01.490] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registered DistortionTree feature
+[07Nov2026 18:21:01.493] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registered DistortionIslandDecoration feature
+[07Nov2026 18:21:01.493] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registered mod features
+[07Nov2026 18:21:01.497] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registering ore generation features...
+[07Nov2026 18:21:01.497] [modloading-sync-worker/INFO] [LegendaryMonuments/]: NeoForge ore hook fired — biome feature additions handled via JSON biome modifiers
+[07Nov2026 18:21:01.497] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Successfully registered ore generation features
+[07Nov2026 18:21:01.498] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registered ore generation features
+[07Nov2026 18:21:01.512] [modloading-sync-worker/INFO] [LegendaryMonuments/]: LegendaryMonuments common initialization complete
+[07Nov2026 18:21:01.512] [modloading-sync-worker/INFO] [LegendaryMonuments/]: LegendaryMonuments common init complete
+[07Nov2026 18:21:02.152] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registering Sanctuary menu type (RegisterEvent/MENU)
+[07Nov2026 18:21:02.646] [modloading-sync-worker/INFO] [LegendaryMonuments/]: Registering FluidType for shadow_ichor
+[07Nov2026 18:21:07.847] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Initializing...
+[07Nov2026 18:21:07.848] [modloading-worker-0/INFO] [LegendaryMonuments/]: Assigned common MenuType fields (NeoForge)
+[07Nov2026 18:21:07.849] [modloading-worker-0/INFO] [LegendaryMonuments/]: LegendaryMonuments NeoForge initialization complete
+[07Nov2026 18:21:07.852] [Cobblemon Showdown/INFO] [com.cobblemon.mod.common.Cobblemon/]: Starting showdown service...
+[07Nov2026 18:21:07.878] [Cobblemon Showdown/INFO] [mega_showdown/]: Showdown files are up to date (v1.3.4).
+[07Nov2026 18:21:08.183] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [chipped] Starting version check at https://api.modrinth.com/updates/BAscRYKm/forge_updates.json
+[07Nov2026 18:21:08.794] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [chipped] Found status: BETA Current: 4.0.2 Target: null
+[07Nov2026 18:21:12.070] [Cobblemon Showdown/INFO] [com.cobblemon.mod.common.Cobblemon/]: Showdown has been started!
+[07Nov2026 18:21:12.071] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Note: Cobblemon data registries are only loaded once per server instance as Pokémon species are not safe to reload.
+[07Nov2026 18:21:12.071] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the mega_showdown:mega_showdown/custom_status registry
+[07Nov2026 18:21:12.073] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the mega_showdown:mega_showdown/showdown/moves registry
+[07Nov2026 18:21:12.074] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the mega_showdown:mega_showdown/showdown/abilities registry
+[07Nov2026 18:21:12.075] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the mega_showdown:mega_showdown/showdown/conditions registry
+[07Nov2026 18:21:12.077] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the mega_showdown:mega_showdown/showdown/held_items registry
+[07Nov2026 18:21:12.079] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the mega_showdown:mega_showdown/showdown/typecharts registry
+[07Nov2026 18:21:12.081] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the mega_showdown:mega_showdown/showdown/scripts registry
+[07Nov2026 18:21:12.082] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:molang registry
+[07Nov2026 18:21:12.085] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:species_features registry
+[07Nov2026 18:21:12.087] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:global_species_features registry
+[07Nov2026 18:21:12.088] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:species_feature_assignments registry
+[07Nov2026 18:21:12.104] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:action_effects registry
+[07Nov2026 18:21:12.109] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:moves registry
+[07Nov2026 18:21:12.117] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:moveset_builders registry
+[07Nov2026 18:21:12.120] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:abilities registry
+[07Nov2026 18:21:12.122] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:behaviours registry
+[07Nov2026 18:21:12.124] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:marks registry
+[07Nov2026 18:21:12.124] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:species registry
+[07Nov2026 18:21:12.124] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:species_additions registry
+[07Nov2026 18:21:12.125] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:pokeballs registry
+[07Nov2026 18:21:12.127] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:properties_tab_completion registry
+[07Nov2026 18:21:12.130] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:party_pools registry
+[07Nov2026 18:21:12.132] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:party_compositions registry
+[07Nov2026 18:21:12.132] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:spawn_detail_presets registry
+[07Nov2026 18:21:12.139] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:spawn_rules registry
+[07Nov2026 18:21:12.161] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:mechanics registry
+[07Nov2026 18:21:12.162] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:bag_items registry
+[07Nov2026 18:21:12.163] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:held_items registry
+[07Nov2026 18:21:12.167] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:dialogues registry
+[07Nov2026 18:21:12.169] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:natural_materials registry
+[07Nov2026 18:21:12.171] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:fossils registry
+[07Nov2026 18:21:12.176] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:npc_preset registry
+[07Nov2026 18:21:12.179] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:npc registry
+[07Nov2026 18:21:12.182] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:dex_entries registry
+[07Nov2026 18:21:12.183] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:dex_entry_additions registry
+[07Nov2026 18:21:12.187] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:dexes registry
+[07Nov2026 18:21:12.188] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:dex_additions registry
+[07Nov2026 18:21:12.189] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:cosmetic_items registry
+[07Nov2026 18:21:12.191] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:callbacks registry
+[07Nov2026 18:21:12.192] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:unlockable_pc_box_wallpapers registry
+[07Nov2026 18:21:12.195] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:starters registry
+[07Nov2026 18:21:12.204] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:spawn_pool_world registry
+[07Nov2026 18:21:12.206] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:pokerods registry
+[07Nov2026 18:21:12.217] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:berries registry
+[07Nov2026 18:21:12.220] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:habitat_pools registry
+[07Nov2026 18:21:12.222] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:seasonings registry
+[07Nov2026 18:21:12.226] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:pokemon_interactions registry
+[07Nov2026 18:21:12.229] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:spawn_bait_effects registry
+[07Nov2026 18:21:12.232] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:ride_settings registry
+[07Nov2026 18:21:12.238] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:technical_machines registry
+[07Nov2026 18:21:12.449] [modloading-sync-worker/INFO] [CorgiLib/]: Initializing network...
+[07Nov2026 18:21:12.456] [modloading-sync-worker/INFO] [CorgiLib/]: Initialized network!
+[07Nov2026 18:21:12.942] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[07Nov2026 18:21:13.010] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Fejcr/Desktop/Custom%20Games/Minecraft%20Hub/test-server/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-srg.jar%23130!/assets/.mcassetsroot' uses unexpected schema
+[07Nov2026 18:21:13.011] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Fejcr/Desktop/Custom%20Games/Minecraft%20Hub/test-server/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-srg.jar%23130!/data/.mcassetsroot' uses unexpected schema
+[07Nov2026 18:21:13.140] [main/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack file/harness, loading it automatically
+[07Nov2026 18:21:14.376] [main/INFO] [net.minecraft.server.Main/]: No existing world data, creating new world
+[07Nov2026 18:21:14.392] [main/ERROR] [net.minecraft.server.dedicated.DedicatedServerProperties/]: No key layers in MapLike[{}]
+[07Nov2026 18:21:14.769] [Worker-Main-3/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:legendarymonuments:spawners/dojo/water_tower_spawner - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblemon:tomato_berry; Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblemon:blue_apricorn_sprout
+[07Nov2026 18:21:14.810] [Worker-Main-3/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:legendarymonuments:chests/tower_spawner_dark - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblemon:black_apricorn_sprout
+[07Nov2026 18:21:14.852] [Worker-Main-3/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:legendarymonuments:spawners/dojo/dark_tower_spawner - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblemon:black_apricorn_sprout
+[07Nov2026 18:21:14.881] [Worker-Main-3/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:legendarymonuments:chests/tower_spawner_water - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblemon:tomato_berry; Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblemon:blue_apricorn_sprout
+[07Nov2026 18:21:15.138] [Worker-Main-3/WARN] [net.minecraft.server.ReloadableServerRegistries/]: Found loot table element validation problem in {minecraft:loot_table:legendarymonuments:npc_rewards/mustard_rewards}.pools[0].entries[0]: Unknown loot table called legendarymonuments:chests/dojo_towers_vaults/tower_reward
+[07Nov2026 18:21:15.139] [Worker-Main-3/WARN] [net.minecraft.server.ReloadableServerRegistries/]: Found loot table element validation problem in {minecraft:loot_table:legendarymonuments:chests/dojo_towers/dark_tower_reward}.pools[0].entries[0]: Unknown loot table called legendarymonuments:chests/dojo_towers_vaults/tower_reward
+[07Nov2026 18:21:15.140] [Worker-Main-3/WARN] [net.minecraft.server.ReloadableServerRegistries/]: Found loot table element validation problem in {minecraft:loot_table:legendarymonuments:chests/dojo_towers/water_tower_reward}.pools[0].entries[0]: Unknown loot table called legendarymonuments:chests/dojo_towers_vaults/tower_reward
+[07Nov2026 18:21:16.341] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 2540 recipes
+[07Nov2026 18:21:16.992] [main/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2533 advancements
+[07Nov2026 18:21:17.037] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded custom elemental statuses
+[07Nov2026 18:21:19.723] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 38 server scripts and 1 client scripts
+[07Nov2026 18:21:22.566] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 936 moves
+[07Nov2026 18:21:22.727] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 321 abilities
+[07Nov2026 18:21:22.949] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 64 entity behaviours
+[07Nov2026 18:21:22.967] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 168 marks
+[07Nov2026 18:21:24.389] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Finished additions
+[07Nov2026 18:21:25.252] [cobblemon Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 6 Datafixer optimizations took 64 milliseconds
+[07Nov2026 18:21:26.508] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 1025 Pokémon species
+[07Nov2026 18:21:26.535] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 0 party compositions.
+[07Nov2026 18:21:26.556] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 22 spawn detail presets.
+[07Nov2026 18:21:26.597] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Starting dummy Showdown battle to force it to pre-load data.
+[07Nov2026 18:21:28.665] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Imported 266 held item IDs from showdown
+[07Nov2026 18:21:28.762] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 15 fossils
+[07Nov2026 18:21:28.974] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 8 callbacks and 0 client callbacks
+[07Nov2026 18:21:31.554] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 70 berries
+[07Nov2026 18:21:31.688] [main/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 167 Pokémon interaction sets
+[07Nov2026 18:21:31.747] [main/WARN] [net.minecraft.core.MappedRegistry/]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:worldgen/biome] are present in data pack: minecraft:empty
+[07Nov2026 18:21:36.583] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 1.21.1
+[07Nov2026 18:21:36.584] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
+[07Nov2026 18:21:36.584] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
+[07Nov2026 18:21:36.584] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[07Nov2026 18:21:36.693] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on *:25565
+[07Nov2026 18:21:36.862] [Server thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using default channel type
+[07Nov2026 18:21:36.940] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[07Nov2026 18:21:36.940] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: The server will make no attempt to authenticate usernames. Beware.
+[07Nov2026 18:21:36.940] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[07Nov2026 18:21:36.940] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: To change this, set "online-mode" to "true" in the server.properties file.
+[07Nov2026 18:21:37.109] [Server thread/INFO] [terrablender/]: Registered region minecraft:overworld to index 0 for type OVERWORLD
+[07Nov2026 18:21:37.110] [Server thread/INFO] [terrablender/]: Registered region minecraft:nether to index 0 for type NETHER
+[07Nov2026 18:21:37.118] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:the_nether
+[07Nov2026 18:21:37.121] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "wgjigsaw"
+[07Nov2026 18:21:38.241] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[07Nov2026 18:21:38.304] [Worker-Main-8/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[07Nov2026 18:21:39.767] [Worker-Main-13/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 22%
+[07Nov2026 18:21:39.768] [Worker-Main-13/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 22%
+[07Nov2026 18:21:39.768] [Worker-Main-13/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 22%
+[07Nov2026 18:21:39.917] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 1677 ms
+[07Nov2026 18:21:39.919] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (2.947s)! For help, type "help"
+[07Nov2026 18:21:40.089] [Server thread/INFO] [com.cobblemon.mod.common.Cobblemon/]: Starting Forge permission node registry
+[07Nov2026 18:21:40.093] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[07Nov2026 18:21:40.097] [Server thread/INFO] [LegendaryMonuments/]: Initializing phone app data storage
+[07Nov2026 18:21:40.110] [Server thread/INFO] [LegendaryMonuments/]: === STARTING SHRINE TRACKER INITIALIZATION ===
+[07Nov2026 18:21:40.112] [Server thread/INFO] [LegendaryMonuments/]: No existing shrine progress file found, starting fresh
+[07Nov2026 18:21:40.113] [Server thread/INFO] [com.cobblemon.mod.common.Cobblemon/]: Optimizing spawn pools...
+[07Nov2026 18:21:40.583] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] HARNESS-BEGIN
+[07Nov2026 18:21:40.585] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] MARK-forceload
+[07Nov2026 18:21:41.099] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] MARK-placing-dojo-far
+[07Nov2026 18:21:42.184] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] MARK-placing-pagoda-far
+[07Nov2026 18:21:42.226] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] MARK-placing-turnback-far
+[07Nov2026 18:21:42.246] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 704, -10, 718)
+[07Nov2026 18:21:42.247] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 704, -10, 678)
+[07Nov2026 18:21:42.267] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 684, -10, 698)
+[07Nov2026 18:21:42.269] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 724, -10, 698)
+[07Nov2026 18:21:42.297] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 724, -10, 654)
+[07Nov2026 18:21:42.313] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 684, -3, 654)
+[07Nov2026 18:21:42.319] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 704, -3, 674)
+[07Nov2026 18:21:42.319] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 704, -3, 634)
+[07Nov2026 18:21:42.320] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 768, -10, 698)
+[07Nov2026 18:21:42.345] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 748, -10, 718)
+[07Nov2026 18:21:42.345] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 748, -10, 678)
+[07Nov2026 18:21:42.370] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 724, -10, 742)
+[07Nov2026 18:21:42.370] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 704, -10, 762)
+[07Nov2026 18:21:42.371] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 660, -10, 634)
+[07Nov2026 18:21:42.371] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 660, -3, 674)
+[07Nov2026 18:21:42.371] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 640, -3, 654)
+[07Nov2026 18:21:42.372] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 660, -3, 634)
+[07Nov2026 18:21:42.373] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 684, -10, 610)
+[07Nov2026 18:21:42.373] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 724, -3, 610)
+[07Nov2026 18:21:42.374] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 684, -3, 610)
+[07Nov2026 18:21:42.374] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 704, -10, 630)
+[07Nov2026 18:21:42.374] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 724, -10, 610)
+[07Nov2026 18:21:42.375] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 704, -3, 590)
+[07Nov2026 18:21:42.375] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 792, -17, 678)
+[07Nov2026 18:21:42.376] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 792, -10, 678)
+[07Nov2026 18:21:42.376] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 792, -10, 718)
+[07Nov2026 18:21:42.376] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 748, -10, 762)
+[07Nov2026 18:21:42.382] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 684, -3, 786)
+[07Nov2026 18:21:42.382] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 724, -10, 786)
+[07Nov2026 18:21:42.382] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 768, -3, 654)
+[07Nov2026 18:21:42.383] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 640, -3, 610)
+[07Nov2026 18:21:42.383] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 660, -10, 590)
+[07Nov2026 18:21:42.383] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 660, -3, 590)
+[07Nov2026 18:21:42.383] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 660, -3, 718)
+[07Nov2026 18:21:42.384] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 680, -3, 698)
+[07Nov2026 18:21:42.384] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 636, 4, 654)
+[07Nov2026 18:21:42.384] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 616, -3, 674)
+[07Nov2026 18:21:42.385] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 616, 4, 634)
+[07Nov2026 18:21:42.385] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 596, -3, 654)
+[07Nov2026 18:21:42.385] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 768, 4, 654)
+[07Nov2026 18:21:42.385] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 748, -3, 674)
+[07Nov2026 18:21:42.386] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 748, 4, 634)
+[07Nov2026 18:21:42.387] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 748, -10, 590)
+[07Nov2026 18:21:42.387] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 768, -10, 610)
+[07Nov2026 18:21:42.389] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 768, -10, 786)
+[07Nov2026 18:21:42.389] [Server thread/WARN] [lithostitched/]: Couldn't find template pool reference: minecraft: (Jigsaw block location: 748, -10, 806)
+[07Nov2026 18:21:42.389] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] MARK-done
+[07Nov2026 18:21:42.390] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] HARNESS-END
+[07Nov2026 18:22:12.848] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping the server
+[07Nov2026 18:22:12.894] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[07Nov2026 18:22:12.896] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[07Nov2026 18:22:12.896] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[07Nov2026 18:22:13.876] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[wgjigsaw]'/minecraft:overworld
+[07Nov2026 18:22:14.264] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[wgjigsaw]'/legendarymonuments:hall_of_origin_world
+[07Nov2026 18:22:14.274] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[wgjigsaw]'/legendarymonuments:distortion_world
+[07Nov2026 18:22:14.284] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[wgjigsaw]'/minecraft:the_nether
+[07Nov2026 18:22:14.294] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[wgjigsaw]'/legendarymonuments:reawakening_sanctum
+[07Nov2026 18:22:14.304] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[wgjigsaw]'/minecraft:the_end
+[07Nov2026 18:22:14.327] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (wgjigsaw): All chunks are saved
+[07Nov2026 18:22:14.327] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (hall_of_origin_world): All chunks are saved
+[07Nov2026 18:22:14.327] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (distortion_world): All chunks are saved
+[07Nov2026 18:22:14.328] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[07Nov2026 18:22:14.328] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (reawakening_sanctum): All chunks are saved
+[07Nov2026 18:22:14.328] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[07Nov2026 18:22:14.328] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved

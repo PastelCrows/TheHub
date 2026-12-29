@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="hublure"
+version="1.0.0"
+displayName="Hub Lure Beacon"
+description="A permanent, craftable block that heavily raises Cobblemon spawn density in its own area, so ordinary mob-farm designs work for Pokemon. Built on Cobblemon's own PokeSnackSpawnerFactory, so lured spawns still obey every biome, light, weather and structure condition the normal pipeline does - they are dense, not lawless. Unlike a Poke Snack it never expires, reaches 12 blocks instead of 8, and runs at 8 Pokemon per chunk against the world's 1.0. Avoids the global pokemonPerChunk edit, which would multiply wild spawns across the entire world to fix one 20-block square."
+
+[[dependencies.hublure]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.hublure]]
+modId="cobblemon"
+type="required"
+versionRange="[1.8,1.9)"
+ordering="AFTER"
+side="BOTH"

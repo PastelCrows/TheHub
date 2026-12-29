@@ -1,0 +1,1200 @@
+[07Nov2026 00:07:39.309] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:blue_bean_cake'
+[07Nov2026 00:07:39.309] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobbleversebadges:johto_rising_badge'
+[07Nov2026 00:07:39.309] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:bitter_potato_sandwich'
+[07Nov2026 00:07:39.309] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:dry_smoky_sandwich'
+[07Nov2026 00:07:39.310] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobbleversebadges:johto_storm_badge'
+[07Nov2026 00:07:39.310] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:slowpoke_tail_pepper_salad'
+[07Nov2026 00:07:39.311] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:rock_casque'
+[07Nov2026 00:07:39.311] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:locator_chip'
+[07Nov2026 00:07:39.312] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:grass_aroma'
+[07Nov2026 00:07:39.312] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:red_chain'
+[07Nov2026 00:07:39.312] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:rival_sling'
+[07Nov2026 00:07:39.312] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:sweet_dessert_sandwich'
+[07Nov2026 00:07:39.313] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:roasted_lum_berry'
+[07Nov2026 00:07:39.313] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:sweet_milk'
+[07Nov2026 00:07:39.313] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:lemon_soda'
+[07Nov2026 00:07:39.313] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:burned_radar'
+[07Nov2026 00:07:39.313] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:spice_pokepuff'
+[07Nov2026 00:07:39.314] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:ninja_salad'
+[07Nov2026 00:07:39.314] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:dyna_tree_radar'
+[07Nov2026 00:07:39.315] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobbleversebadges:sinnoh_beacon_badge'
+[07Nov2026 00:07:39.315] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:sour_zesty_sandwich'
+[07Nov2026 00:07:39.315] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobbleversebadges:johto_mineral_badge'
+[07Nov2026 00:07:39.315] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:red_bean'
+[07Nov2026 00:07:39.315] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:berry_grain_cake'
+[07Nov2026 00:07:39.315] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:salty_boiled_egg_curry'
+[07Nov2026 00:07:39.316] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:low_blue_shake'
+[07Nov2026 00:07:39.316] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:beanburger_curry'
+[07Nov2026 00:07:39.316] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:spicy_fillet_sandwich'
+[07Nov2026 00:07:39.316] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobbleversebadges:kanto_boulder_badge'
+[07Nov2026 00:07:39.317] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:red_mushroom_cake'
+[07Nov2026 00:07:39.317] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobbleversebadges:kanto_cascade_badge'
+[07Nov2026 00:07:39.317] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:deluxe_violet_shake'
+[07Nov2026 00:07:39.317] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:spicy_potato_curry'
+[07Nov2026 00:07:39.317] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:fossilized_helmet'
+[07Nov2026 00:07:39.318] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:hypnotic_whip'
+[07Nov2026 00:07:39.318] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:medium_yellow_shake'
+[07Nov2026 00:07:39.318] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:roasted_coba_berry'
+[07Nov2026 00:07:39.319] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:radio_card'
+[07Nov2026 00:07:39.319] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:fire_lighter'
+[07Nov2026 00:07:39.319] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:corrupted_shard'
+[07Nov2026 00:07:39.319] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:dubious_food'
+[07Nov2026 00:07:39.319] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:necrozma_dawn_radar'
+[07Nov2026 00:07:39.319] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:rocket_key'
+[07Nov2026 00:07:39.319] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:contrary_chocolate_meat_salad'
+[07Nov2026 00:07:39.320] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:synthetic_matrix'
+[07Nov2026 00:07:39.320] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:meteorite_crystal'
+[07Nov2026 00:07:39.320] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobbleversebadges:hoenn_balance_badge'
+[07Nov2026 00:07:39.321] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:dry_malasada'
+[07Nov2026 00:07:39.322] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:water_veil_tofu_salad'
+[07Nov2026 00:07:39.322] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:calm_mind_fruit_salad'
+[07Nov2026 00:07:39.322] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobbleversebadges:sinnoh_forest_badge'
+[07Nov2026 00:07:39.322] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:cryo_relic'
+[07Nov2026 00:07:39.323] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:silver_wing'
+[07Nov2026 00:07:39.323] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:valor_proof'
+[07Nov2026 00:07:39.323] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:roasted_chople_berry'
+[07Nov2026 00:07:39.323] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:psychic_medallion'
+[07Nov2026 00:07:39.324] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:desolate_gem'
+[07Nov2026 00:07:39.324] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobbleversebadges:hoenn_heat_badge'
+[07Nov2026 00:07:39.324] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:bean_medley_curry'
+[07Nov2026 00:07:39.324] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:water_rod'
+[07Nov2026 00:07:39.324] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:sour_cheese_sandwich'
+[07Nov2026 00:07:39.325] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:deluxe_bb_shake'
+[07Nov2026 00:07:39.325] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: lumymon:earth_core'
+[07Nov2026 00:07:39.325] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobblecuisine:sweet_fruit_sandwich'
+[07Nov2026 00:07:39.325] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: cobbleversebadges:johto_glacier_badge'
+[07Nov2026 00:07:39.331] [Server thread/INFO] [FTB Quests/]: Loaded 8 chapter groups, 42 chapters, 1373 quests, 8 reward tables
+[07Nov2026 00:07:39.449] [Server thread/INFO] [cobblemonminigames/]: Loaded 4828 gacha species from Cobblemon's world spawn pool
+[07Nov2026 00:07:39.512] [Server thread/INFO] [LegendaryMonuments/]: Initializing phone app data storage
+[07Nov2026 00:07:39.528] [Server thread/INFO] [LegendaryMonuments/]: === STARTING SHRINE TRACKER INITIALIZATION ===
+[07Nov2026 00:07:39.530] [Server thread/INFO] [LegendaryMonuments/]: No existing shrine progress file found, starting fresh
+[07Nov2026 00:07:39.655] [Server thread/INFO] [com.dreamdisplays.libs.com.zaxxer.hikari.HikariDataSource/]: HikariPool-1 - Starting...
+[07Nov2026 00:07:40.194] [Server thread/INFO] [com.dreamdisplays.libs.com.zaxxer.hikari.pool.HikariPool/]: HikariPool-1 - Added connection org.sqlite.jdbc4.JDBC4Connection@a2650d9
+[07Nov2026 00:07:40.197] [Server thread/INFO] [com.dreamdisplays.libs.com.zaxxer.hikari.HikariDataSource/]: HikariPool-1 - Start completed.
+[07Nov2026 00:07:40.394] [Server thread/INFO] [Exposed/]: Preparing create tables statements took 41ms
+[07Nov2026 00:07:40.394] [Server thread/INFO] [Exposed/]: Preparing create sequences statements took 0ms
+[07Nov2026 00:07:40.394] [Server thread/INFO] [Exposed/]: Preparing alter tables statements took 0ms
+[07Nov2026 00:07:40.395] [Server thread/INFO] [Exposed/]: Checking mapping consistence took 1ms
+[07Nov2026 00:07:40.506] [Server thread/INFO] [com.dreamdisplays.platform.server.NeoForgeServer$Companion/]: Server started. Storage connected.
+[07Nov2026 00:07:40.567] [Server thread/WARN] [biolith/]: More than one Overworld dimension world created; cowardly ignoring 'minecraft:server_faucet_test_level' in favor of 'minecraft:overworld'
+[07Nov2026 00:07:40.720] [Server thread/WARN] [biolith/]: More than one Overworld dimension world created; cowardly ignoring 'minecraft:server_projectile_test_level' in favor of 'minecraft:overworld'
+[07Nov2026 00:07:40.928] [Server thread/INFO] [VSS/]: VSS LOD request processing deferred until LAN
+[07Nov2026 00:07:40.928] [Server thread/INFO] [sgui/]: Server GUI (SGui) started!
+[07Nov2026 00:07:40.963] [Server thread/INFO] [Cobbledex/]: Server initialized...
+[07Nov2026 00:07:40.966] [Server thread/INFO] [Cobbledex/]: Loading CobbledexCoopDiscovery at "C:\Users\Fejcr\AppData\Roaming\PrismLauncher\instances\Cobblemon NeoForge\minecraft\saves\New World\.\cobbledex-coop.json"...
+[07Nov2026 00:07:40.979] [Server thread/INFO] [com.cobblemon.mod.common.Cobblemon/]: Optimizing spawn pools...
+[07Nov2026 00:07:41.472] [Server thread/INFO] [cobblemon-battle-extras/]: [BattleExtras] Loaded server config from C:\Users\Fejcr\AppData\Roaming\PrismLauncher\instances\Cobblemon NeoForge\minecraft\config\cobblemon-battle-extras-server.json
+[07Nov2026 00:07:41.485] [Server thread/INFO] [Cobblemon: Perfect Partners/]: Cobblemon: Perfect Partners loaded 0 Pokémon partner records and 1 Contest songs
+[07Nov2026 00:07:41.678] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[07Nov2026 00:07:41.855] [Server thread/INFO] [neruina/]: No blacklist files found, skipping blacklist loading
+[07Nov2026 00:07:42.653] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[07Nov2026 00:07:42.654] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[07Nov2026 00:07:44.861] [Render thread/INFO] [fzzy_config/]: Saved config common_config to file C:\Users\Fejcr\AppData\Roaming\PrismLauncher\instances\Cobblemon NeoForge\minecraft\config\immersive_paintings\common_config.toml
+[07Nov2026 00:07:45.072] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Pastel_Crows[local:E:1ce95255] logged in with entity id 6 at (7.5, 89.0, 41.5)
+[07Nov2026 00:07:45.234] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Minimap required item set to nothing.
+[07Nov2026 00:07:45.234] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: New Xaero hud session initialized!
+[07Nov2026 00:07:45.324] [Render thread/INFO] [xaero.map.WorldMap/]: Fullscreen map required item set to nothing.
+[07Nov2026 00:07:45.337] [Render thread/INFO] [xaero.map.WorldMap/]: New world map session initialized!
+[07Nov2026 00:07:45.436] [Server thread/ERROR] [com.cobblemon.mod.common.Cobblemon/]: .old File tm_moves for e35c8de2-f8b4-4a31-9085-44c1ba9ed15f is corrupt or missing. Data is lost
+[07Nov2026 00:07:45.516] [Server thread/ERROR] [com.cobblemon.mod.common.Cobblemon/]: .old File pokedex for e35c8de2-f8b4-4a31-9085-44c1ba9ed15f is corrupt or missing. Data is lost
+[07Nov2026 00:07:45.535] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: receiving_level_screen
+[07Nov2026 00:07:45.544] [Server thread/ERROR] [com.cobblemon.mod.common.Cobblemon/]: .old File cobblemonplayerdata for e35c8de2-f8b4-4a31-9085-44c1ba9ed15f is corrupt or missing. Data is lost
+[07Nov2026 00:07:45.562] [Render thread/INFO] [Iris/]: Reloading pipeline on dimension change: minecraft:overworld => minecraft:overworld
+[07Nov2026 00:07:45.563] [Render thread/INFO] [Iris/]: Destroying pipeline minecraft:overworld
+[07Nov2026 00:07:45.572] [Server thread/ERROR] [com.cobblemon.mod.common.Cobblemon/]: .old File cobblenav/spawndata for e35c8de2-f8b4-4a31-9085-44c1ba9ed15f is corrupt or missing. Data is lost
+[07Nov2026 00:07:45.586] [Server thread/ERROR] [com.cobblemon.mod.common.Cobblemon/]: .old File counter for e35c8de2-f8b4-4a31-9085-44c1ba9ed15f is corrupt or missing. Data is lost
+[07Nov2026 00:07:45.601] [Render thread/INFO] [Iris/]: Creating pipeline for dimension minecraft:overworld
+[07Nov2026 00:07:45.879] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Pastel_Crows joined the game
+[07Nov2026 00:07:46.076] [Server thread/INFO] [Radical Cobblemon Trainers/]: Registered trainer player: Pastel_Crows
+[07Nov2026 00:07:46.533] [Server thread/INFO] [mythsandlegends/]: Player Pastel_Crows joined, sending transformation config.
+[07Nov2026 00:07:46.783] [Render thread/WARN] [mixin/]: Error loading class: net/caffeinemc/sodium/client/render/chunk/compile/pipeline/BlockRenderer (java.lang.ClassNotFoundException: net.caffeinemc.sodium.client.render.chunk.compile.pipeline.BlockRenderer)
+[07Nov2026 00:07:46.786] [Render thread/WARN] [mixin/]: Error loading class: me/jellysquid/mods/sodium/client/render/chunk/compile/pipeline/BlockRenderer (java.lang.ClassNotFoundException: me.jellysquid.mods.sodium.client.render.chunk.compile.pipeline.BlockRenderer)
+[07Nov2026 00:07:46.967] [Server thread/INFO] [Cobbledex/]: Added 0 entries in Pastel_Crows's Cobbledex
+[07Nov2026 00:07:46.976] [Render thread/INFO] [ChunkBuilder/]: Started 10 worker threads
+[07Nov2026 00:07:47.349] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2465ms or 49 ticks behind
+[07Nov2026 00:07:47.534] [Render thread/INFO] [catchrate-display/]: [CatchRateDisplay] Registered /catchrate command
+[07Nov2026 00:07:47.535] [Render thread/INFO] [Cobbledex/]: Registering NeoForge client commands
+[07Nov2026 00:07:47.553] [Render thread/WARN] [io.wispforest.accessories.impl.AccessoriesHolderImpl/]: It seems the given player has no slots bound to it within a init call, is that desired?
+[07Nov2026 00:07:47.590] [Render thread/WARN] [Extreme Sound Muffler/]: ESM: Anchor list not found; Creating empty Anchor list
+[07Nov2026 00:07:47.612] [Server thread/INFO] [pingwheel/]: Channel update: Pastel_Crows -> default
+[07Nov2026 00:07:47.661] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Enhanced Celestials 2 translation settings not yet configured. Use /ecc translate config to set up these rules. Modpack developers: once these settings are created ship them with your modpack to hide this prompt from showing again. 
+[07Nov2026 00:07:47.708] [Render thread/INFO] [ShulkerBoxTooltip/]: [ShulkerBoxTooltip] Server integration enabled, attempting handshake...
+[07Nov2026 00:07:47.718] [Server thread/INFO] [ShulkerBoxTooltip/]: [ShulkerBoxTooltip] Pastel_Crows: protocol version: 2.0
+[07Nov2026 00:07:47.773] [Server thread/INFO] [ShulkerBoxTooltip Plugins/]: [ShulkerBoxTooltip Plugins] Loading 2 plugins: supplementaries, shulkerboxtooltip
+[07Nov2026 00:07:47.811] [Server thread/INFO] [ShulkerBoxTooltip Plugins/]: [ShulkerBoxTooltip Plugins] Registered 3 providers for mod supplementaries
+[07Nov2026 00:07:47.826] [Server thread/INFO] [ShulkerBoxTooltip Plugins/]: [ShulkerBoxTooltip Plugins] Registered 31 providers for mod shulkerboxtooltip
+[07Nov2026 00:07:47.850] [ForkJoinPool.commonPool-worker-12/INFO] [Inventory Particles/]: [Inventory Particles]: Started linking particle configs for VANILLA items...
+[07Nov2026 00:07:47.873] [ForkJoinPool.commonPool-worker-12/INFO] [Inventory Particles/]: [Inventory Particles]: Finished linking particle configs for VANILLA items! It took 0.023 seconds. Amount: 1334
+[07Nov2026 00:07:47.877] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles]: Started linking particle configs for MODDED items...
+[07Nov2026 00:07:47.937] [Render thread/INFO] [Supplementaries/]: Synced Captured Mobs settings
+[07Nov2026 00:07:47.938] [Render thread/INFO] [Supplementaries/]: Synced Hourglass data
+[07Nov2026 00:07:47.952] [Render thread/INFO] [Moonlight/]: Synced Custom World Data [supplementaries_globe_data]
+[07Nov2026 00:07:48.001] [Render thread/INFO] [Sounds/]: Building tag cache.
+[07Nov2026 00:07:48.017] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Starting JEI...
+[07Nov2026 00:07:48.018] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Configuring JEI...
+[07Nov2026 00:07:48.021] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Configuring JEI took 3.423 milliseconds
+[07Nov2026 00:07:48.037] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering item subtypes...
+[07Nov2026 00:07:48.053] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:07:48.059] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering item subtypes: sophisticatedbackpacks:default took 11.00 milliseconds
+[07Nov2026 00:07:48.073] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering item subtypes: sophisticatedstorage:default took 11.16 milliseconds
+[07Nov2026 00:07:48.074] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering item subtypes took 36.39 milliseconds
+[07Nov2026 00:07:48.074] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering fluid subtypes...
+[07Nov2026 00:07:48.076] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering fluid subtypes took 1.325 milliseconds
+[07Nov2026 00:07:48.080] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering ingredients...
+[07Nov2026 00:07:48.774] [Render thread/ERROR] [thedarkcolour.kotlinforforge.neoforge.LoggerKt/]: Exception caught during firing event: 'net.minecraft.world.level.block.state.properties.BooleanProperty com.cobblemon.mod.common.block.TypeGemClusterBlock$Companion.getSHOULD_GROW()'
+	Index: 0
+	Listeners:
+		0: net.neoforged.bus.EventListenerFactory$buildContents/0x0000000802aa0000@290b4238
+java.lang.NoSuchMethodError: 'net.minecraft.world.level.block.state.properties.BooleanProperty com.cobblemon.mod.common.block.TypeGemClusterBlock$Companion.getSHOULD_GROW()'
+	at TRANSFORMER/gravels_extended_battles@2.0.0-Alpha.15/drai.dev.gravelsextendedbattles.neoforge.GEBCreativeTabs.gemClusterEntries(GEBCreativeTabs.kt:97)
+	at TRANSFORMER/gravels_extended_battles@2.0.0-Alpha.15/drai.dev.gravelsextendedbattles.neoforge.GEBCreativeTabs.buildContents(GEBCreativeTabs.kt:59)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:342)
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModContainer.acceptEvent(ModContainer.java:177)
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.lambda$postEvent$13(ModLoader.java:358)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModList.forEachModInOrder(ModList.java:174)
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.postEvent(ModLoader.java:358)
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.event.EventHooks.onCreativeModeTabBuildContents(EventHooks.java:1134)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents$mixinextras$wrapped$38(CreativeModeTab.java:145)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.mixinextras$bridge$buildContents$mixinextras$wrapped$38$39(CreativeModeTab.java)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.wrapMethod$zem000$modernfix$buildContentsIfChanged(CreativeModeTab.java:532)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents(CreativeModeTab.java)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.lambda$create$2(ItemStackListFactory.java:100)
+	at MC-BOOTSTRAP/it.unimi.dsi.fastutil@8.5.12/it.unimi.dsi.fastutil.objects.ObjectArrayList$Spliterator.forEachRemaining(ObjectArrayList.java:955)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.create(ItemStackListFactory.java:81)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.VanillaPlugin.registerIngredients(VanillaPlugin.java:194)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.registration.IngredientManagerBuilder.registerIngredients(IngredientManagerBuilder.java:54)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginCaller.callOnPlugins(PluginCaller.java:26)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginLoader.registerIngredients(PluginLoader.java:90)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.startup.JeiStarter.start(JeiStarter.java:125)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.transitionState(StartEventObserver.java:200)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.startIfReady(StartEventObserver.java:112)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.onRecipesUpdatedEvent(StartEventObserver.java:101)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328)
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.client.ClientHooks.onRecipesUpdated(ClientHooks.java:664)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.multiplayer.ClientPacketListener.handleUpdateRecipes(ClientPacketListener.java:1506)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:32)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:13)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:27)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:148)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:122)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:111)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.runTick(Minecraft.java:1155)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.run(Minecraft.java:807)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[07Nov2026 00:07:48.776] [Render thread/ERROR] [net.neoforged.fml.ModContainer/LOADING]: Caught exception during event net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent@30d82f89 dispatch for modid gravels_extended_battles
+java.lang.NoSuchMethodError: 'net.minecraft.world.level.block.state.properties.BooleanProperty com.cobblemon.mod.common.block.TypeGemClusterBlock$Companion.getSHOULD_GROW()'
+	at TRANSFORMER/gravels_extended_battles@2.0.0-Alpha.15/drai.dev.gravelsextendedbattles.neoforge.GEBCreativeTabs.gemClusterEntries(GEBCreativeTabs.kt:97) ~[gravels_extended_battles-neoforge-2.0.0-Alpha.15.jar%23615!/:?]
+	at TRANSFORMER/gravels_extended_battles@2.0.0-Alpha.15/drai.dev.gravelsextendedbattles.neoforge.GEBCreativeTabs.buildContents(GEBCreativeTabs.kt:59) ~[gravels_extended_battles-neoforge-2.0.0-Alpha.15.jar%23615!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:342) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModContainer.acceptEvent(ModContainer.java:177) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.lambda$postEvent$13(ModLoader.java:358) ~[loader-4.0.45.jar%23153!/:4.0]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModList.forEachModInOrder(ModList.java:174) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.postEvent(ModLoader.java:358) ~[loader-4.0.45.jar%23153!/:4.0]
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.event.EventHooks.onCreativeModeTabBuildContents(EventHooks.java:1134) ~[neoforge-21.1.265-universal.jar%23484!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents$mixinextras$wrapped$38(CreativeModeTab.java:145) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.mixinextras$bridge$buildContents$mixinextras$wrapped$38$39(CreativeModeTab.java) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.wrapMethod$zem000$modernfix$buildContentsIfChanged(CreativeModeTab.java:532) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents(CreativeModeTab.java) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.lambda$create$2(ItemStackListFactory.java:100) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at MC-BOOTSTRAP/it.unimi.dsi.fastutil@8.5.12/it.unimi.dsi.fastutil.objects.ObjectArrayList$Spliterator.forEachRemaining(ObjectArrayList.java:955) ~[fastutil-8.5.12.jar%23137!/:?]
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762) ~[?:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.create(ItemStackListFactory.java:81) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.VanillaPlugin.registerIngredients(VanillaPlugin.java:194) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.registration.IngredientManagerBuilder.registerIngredients(IngredientManagerBuilder.java:54) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginCaller.callOnPlugins(PluginCaller.java:26) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginLoader.registerIngredients(PluginLoader.java:90) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.startup.JeiStarter.start(JeiStarter.java:125) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.transitionState(StartEventObserver.java:200) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.startIfReady(StartEventObserver.java:112) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.onRecipesUpdatedEvent(StartEventObserver.java:101) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328) ~[bus-8.0.5.jar%23156!/:?]
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.client.ClientHooks.onRecipesUpdated(ClientHooks.java:664) ~[neoforge-21.1.265-universal.jar%23484!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.multiplayer.ClientPacketListener.handleUpdateRecipes(ClientPacketListener.java:1506) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:32) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:13) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:27) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:148) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:122) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:111) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.runTick(Minecraft.java:1155) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.run(Minecraft.java:807) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[07Nov2026 00:07:48.779] [Render thread/ERROR] [mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory/]: Item Group crashed while building contents.Items from this group will be missing from the JEI ingredient list: Cobblemon: Archaeology
+net.neoforged.fml.ModLoadingException: Loading errors encountered:
+	- Gravel's Extended Battles (gravels_extended_battles) encountered an error while dispatching the net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent event
+	  java.lang.NoSuchMethodError: 'net.minecraft.world.level.block.state.properties.BooleanProperty com.cobblemon.mod.common.block.TypeGemClusterBlock$Companion.getSHOULD_GROW()'
+
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModContainer.acceptEvent(ModContainer.java:181) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.lambda$postEvent$13(ModLoader.java:358) ~[loader-4.0.45.jar%23153!/:4.0]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModList.forEachModInOrder(ModList.java:174) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.postEvent(ModLoader.java:358) ~[loader-4.0.45.jar%23153!/:4.0]
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.event.EventHooks.onCreativeModeTabBuildContents(EventHooks.java:1134) ~[neoforge-21.1.265-universal.jar%23484!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents$mixinextras$wrapped$38(CreativeModeTab.java:145) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.mixinextras$bridge$buildContents$mixinextras$wrapped$38$39(CreativeModeTab.java) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.wrapMethod$zem000$modernfix$buildContentsIfChanged(CreativeModeTab.java:532) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents(CreativeModeTab.java) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.lambda$create$2(ItemStackListFactory.java:100) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at MC-BOOTSTRAP/it.unimi.dsi.fastutil@8.5.12/it.unimi.dsi.fastutil.objects.ObjectArrayList$Spliterator.forEachRemaining(ObjectArrayList.java:955) ~[fastutil-8.5.12.jar%23137!/:?]
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762) ~[?:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.create(ItemStackListFactory.java:81) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.VanillaPlugin.registerIngredients(VanillaPlugin.java:194) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.registration.IngredientManagerBuilder.registerIngredients(IngredientManagerBuilder.java:54) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginCaller.callOnPlugins(PluginCaller.java:26) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginLoader.registerIngredients(PluginLoader.java:90) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.startup.JeiStarter.start(JeiStarter.java:125) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.transitionState(StartEventObserver.java:200) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.startIfReady(StartEventObserver.java:112) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.onRecipesUpdatedEvent(StartEventObserver.java:101) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328) ~[bus-8.0.5.jar%23156!/:?]
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.client.ClientHooks.onRecipesUpdated(ClientHooks.java:664) ~[neoforge-21.1.265-universal.jar%23484!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.multiplayer.ClientPacketListener.handleUpdateRecipes(ClientPacketListener.java:1506) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:32) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:13) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:27) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:148) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:122) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:111) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.runTick(Minecraft.java:1155) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.run(Minecraft.java:807) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[07Nov2026 00:07:48.819] [Render thread/ERROR] [thedarkcolour.kotlinforforge.neoforge.LoggerKt/]: Exception caught during firing event: Class com.cobblemon.mod.common.CobblemonItems does not have member field 'com.cobblemon.mod.common.item.CobblemonItem FLAME_ORB'
+	Index: 0
+	Listeners:
+		0: net.neoforged.bus.EventListenerFactory$buildContents/0x0000000802aa0800@35759e75
+java.lang.NoSuchFieldError: Class com.cobblemon.mod.common.CobblemonItems does not have member field 'com.cobblemon.mod.common.item.CobblemonItem FLAME_ORB'
+	at TRANSFORMER/gravelmon@4.0.0-Alpha.8/drai.dev.gravelmon.neoforge.CreativeTabsInit.buildContents(CreativeTabsInit.kt:312)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:342)
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModContainer.acceptEvent(ModContainer.java:177)
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.lambda$postEvent$13(ModLoader.java:358)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModList.forEachModInOrder(ModList.java:174)
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.postEvent(ModLoader.java:358)
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.event.EventHooks.onCreativeModeTabBuildContents(EventHooks.java:1134)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents$mixinextras$wrapped$38(CreativeModeTab.java:145)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.mixinextras$bridge$buildContents$mixinextras$wrapped$38$39(CreativeModeTab.java)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.wrapMethod$zem000$modernfix$buildContentsIfChanged(CreativeModeTab.java:532)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents(CreativeModeTab.java)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.lambda$create$2(ItemStackListFactory.java:100)
+	at MC-BOOTSTRAP/it.unimi.dsi.fastutil@8.5.12/it.unimi.dsi.fastutil.objects.ObjectArrayList$Spliterator.forEachRemaining(ObjectArrayList.java:955)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.create(ItemStackListFactory.java:81)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.VanillaPlugin.registerIngredients(VanillaPlugin.java:194)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.registration.IngredientManagerBuilder.registerIngredients(IngredientManagerBuilder.java:54)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginCaller.callOnPlugins(PluginCaller.java:26)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginLoader.registerIngredients(PluginLoader.java:90)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.startup.JeiStarter.start(JeiStarter.java:125)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.transitionState(StartEventObserver.java:200)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.startIfReady(StartEventObserver.java:112)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.onRecipesUpdatedEvent(StartEventObserver.java:101)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328)
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.client.ClientHooks.onRecipesUpdated(ClientHooks.java:664)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.multiplayer.ClientPacketListener.handleUpdateRecipes(ClientPacketListener.java:1506)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:32)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:13)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:27)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:148)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:122)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:111)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.runTick(Minecraft.java:1155)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.run(Minecraft.java:807)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[07Nov2026 00:07:48.821] [Render thread/ERROR] [net.neoforged.fml.ModContainer/LOADING]: Caught exception during event net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent@6845ed93 dispatch for modid gravelmon
+java.lang.NoSuchFieldError: Class com.cobblemon.mod.common.CobblemonItems does not have member field 'com.cobblemon.mod.common.item.CobblemonItem FLAME_ORB'
+	at TRANSFORMER/gravelmon@4.0.0-Alpha.8/drai.dev.gravelmon.neoforge.CreativeTabsInit.buildContents(CreativeTabsInit.kt:312) ~[gravelmon-neoforge-4.0.0-Alpha.8.jar%23614!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:342) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModContainer.acceptEvent(ModContainer.java:177) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.lambda$postEvent$13(ModLoader.java:358) ~[loader-4.0.45.jar%23153!/:4.0]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModList.forEachModInOrder(ModList.java:174) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.postEvent(ModLoader.java:358) ~[loader-4.0.45.jar%23153!/:4.0]
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.event.EventHooks.onCreativeModeTabBuildContents(EventHooks.java:1134) ~[neoforge-21.1.265-universal.jar%23484!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents$mixinextras$wrapped$38(CreativeModeTab.java:145) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.mixinextras$bridge$buildContents$mixinextras$wrapped$38$39(CreativeModeTab.java) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.wrapMethod$zem000$modernfix$buildContentsIfChanged(CreativeModeTab.java:532) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents(CreativeModeTab.java) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.lambda$create$2(ItemStackListFactory.java:100) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at MC-BOOTSTRAP/it.unimi.dsi.fastutil@8.5.12/it.unimi.dsi.fastutil.objects.ObjectArrayList$Spliterator.forEachRemaining(ObjectArrayList.java:955) ~[fastutil-8.5.12.jar%23137!/:?]
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762) ~[?:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.create(ItemStackListFactory.java:81) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.VanillaPlugin.registerIngredients(VanillaPlugin.java:194) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.registration.IngredientManagerBuilder.registerIngredients(IngredientManagerBuilder.java:54) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginCaller.callOnPlugins(PluginCaller.java:26) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginLoader.registerIngredients(PluginLoader.java:90) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.startup.JeiStarter.start(JeiStarter.java:125) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.transitionState(StartEventObserver.java:200) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.startIfReady(StartEventObserver.java:112) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.onRecipesUpdatedEvent(StartEventObserver.java:101) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328) ~[bus-8.0.5.jar%23156!/:?]
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.client.ClientHooks.onRecipesUpdated(ClientHooks.java:664) ~[neoforge-21.1.265-universal.jar%23484!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.multiplayer.ClientPacketListener.handleUpdateRecipes(ClientPacketListener.java:1506) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:32) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:13) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:27) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:148) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:122) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:111) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.runTick(Minecraft.java:1155) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.run(Minecraft.java:807) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[07Nov2026 00:07:48.822] [Render thread/ERROR] [mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory/]: Item Group crashed while building contents.Items from this group will be missing from the JEI ingredient list: Cobblemon: Held Items
+net.neoforged.fml.ModLoadingException: Loading errors encountered:
+	- Gravelmon (gravelmon) encountered an error while dispatching the net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent event
+	  java.lang.NoSuchFieldError: Class com.cobblemon.mod.common.CobblemonItems does not have member field 'com.cobblemon.mod.common.item.CobblemonItem FLAME_ORB'
+
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModContainer.acceptEvent(ModContainer.java:181) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.lambda$postEvent$13(ModLoader.java:358) ~[loader-4.0.45.jar%23153!/:4.0]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModList.forEachModInOrder(ModList.java:174) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.postEvent(ModLoader.java:358) ~[loader-4.0.45.jar%23153!/:4.0]
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.event.EventHooks.onCreativeModeTabBuildContents(EventHooks.java:1134) ~[neoforge-21.1.265-universal.jar%23484!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents$mixinextras$wrapped$38(CreativeModeTab.java:145) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.mixinextras$bridge$buildContents$mixinextras$wrapped$38$39(CreativeModeTab.java) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.wrapMethod$zem000$modernfix$buildContentsIfChanged(CreativeModeTab.java:532) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents(CreativeModeTab.java) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.lambda$create$2(ItemStackListFactory.java:100) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at MC-BOOTSTRAP/it.unimi.dsi.fastutil@8.5.12/it.unimi.dsi.fastutil.objects.ObjectArrayList$Spliterator.forEachRemaining(ObjectArrayList.java:955) ~[fastutil-8.5.12.jar%23137!/:?]
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762) ~[?:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.create(ItemStackListFactory.java:81) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.VanillaPlugin.registerIngredients(VanillaPlugin.java:194) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.registration.IngredientManagerBuilder.registerIngredients(IngredientManagerBuilder.java:54) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginCaller.callOnPlugins(PluginCaller.java:26) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginLoader.registerIngredients(PluginLoader.java:90) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.startup.JeiStarter.start(JeiStarter.java:125) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.transitionState(StartEventObserver.java:200) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.startIfReady(StartEventObserver.java:112) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.onRecipesUpdatedEvent(StartEventObserver.java:101) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328) ~[bus-8.0.5.jar%23156!/:?]
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.client.ClientHooks.onRecipesUpdated(ClientHooks.java:664) ~[neoforge-21.1.265-universal.jar%23484!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.multiplayer.ClientPacketListener.handleUpdateRecipes(ClientPacketListener.java:1506) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:32) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:13) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:27) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:148) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:122) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:111) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.runTick(Minecraft.java:1155) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.run(Minecraft.java:807) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[07Nov2026 00:07:48.835] [Render thread/ERROR] [thedarkcolour.kotlinforforge.neoforge.LoggerKt/]: Exception caught during firing event: Class com.cobblemon.mod.common.CobblemonItems does not have member field 'com.cobblemon.mod.common.item.CobblemonItem DUBIOUS_DISC'
+	Index: 0
+	Listeners:
+		0: net.neoforged.bus.EventListenerFactory$buildContents/0x0000000802aa0800@35759e75
+java.lang.NoSuchFieldError: Class com.cobblemon.mod.common.CobblemonItems does not have member field 'com.cobblemon.mod.common.item.CobblemonItem DUBIOUS_DISC'
+	at TRANSFORMER/gravelmon@4.0.0-Alpha.8/drai.dev.gravelmon.neoforge.CreativeTabsInit.buildContents(CreativeTabsInit.kt:84)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:342)
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModContainer.acceptEvent(ModContainer.java:177)
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.lambda$postEvent$13(ModLoader.java:358)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModList.forEachModInOrder(ModList.java:174)
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.postEvent(ModLoader.java:358)
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.event.EventHooks.onCreativeModeTabBuildContents(EventHooks.java:1134)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents$mixinextras$wrapped$38(CreativeModeTab.java:145)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.mixinextras$bridge$buildContents$mixinextras$wrapped$38$39(CreativeModeTab.java)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.wrapMethod$zem000$modernfix$buildContentsIfChanged(CreativeModeTab.java:532)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents(CreativeModeTab.java)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.lambda$create$2(ItemStackListFactory.java:100)
+	at MC-BOOTSTRAP/it.unimi.dsi.fastutil@8.5.12/it.unimi.dsi.fastutil.objects.ObjectArrayList$Spliterator.forEachRemaining(ObjectArrayList.java:955)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.create(ItemStackListFactory.java:81)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.VanillaPlugin.registerIngredients(VanillaPlugin.java:194)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.registration.IngredientManagerBuilder.registerIngredients(IngredientManagerBuilder.java:54)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginCaller.callOnPlugins(PluginCaller.java:26)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginLoader.registerIngredients(PluginLoader.java:90)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.startup.JeiStarter.start(JeiStarter.java:125)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.transitionState(StartEventObserver.java:200)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.startIfReady(StartEventObserver.java:112)
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.onRecipesUpdatedEvent(StartEventObserver.java:101)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328)
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.client.ClientHooks.onRecipesUpdated(ClientHooks.java:664)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.multiplayer.ClientPacketListener.handleUpdateRecipes(ClientPacketListener.java:1506)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:32)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:13)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:27)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:148)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:122)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:111)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.runTick(Minecraft.java:1155)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.run(Minecraft.java:807)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[07Nov2026 00:07:48.836] [Render thread/ERROR] [net.neoforged.fml.ModContainer/LOADING]: Caught exception during event net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent@4db879 dispatch for modid gravelmon
+java.lang.NoSuchFieldError: Class com.cobblemon.mod.common.CobblemonItems does not have member field 'com.cobblemon.mod.common.item.CobblemonItem DUBIOUS_DISC'
+	at TRANSFORMER/gravelmon@4.0.0-Alpha.8/drai.dev.gravelmon.neoforge.CreativeTabsInit.buildContents(CreativeTabsInit.kt:84) ~[gravelmon-neoforge-4.0.0-Alpha.8.jar%23614!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:342) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModContainer.acceptEvent(ModContainer.java:177) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.lambda$postEvent$13(ModLoader.java:358) ~[loader-4.0.45.jar%23153!/:4.0]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModList.forEachModInOrder(ModList.java:174) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.postEvent(ModLoader.java:358) ~[loader-4.0.45.jar%23153!/:4.0]
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.event.EventHooks.onCreativeModeTabBuildContents(EventHooks.java:1134) ~[neoforge-21.1.265-universal.jar%23484!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents$mixinextras$wrapped$38(CreativeModeTab.java:145) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.mixinextras$bridge$buildContents$mixinextras$wrapped$38$39(CreativeModeTab.java) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.wrapMethod$zem000$modernfix$buildContentsIfChanged(CreativeModeTab.java:532) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents(CreativeModeTab.java) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.lambda$create$2(ItemStackListFactory.java:100) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at MC-BOOTSTRAP/it.unimi.dsi.fastutil@8.5.12/it.unimi.dsi.fastutil.objects.ObjectArrayList$Spliterator.forEachRemaining(ObjectArrayList.java:955) ~[fastutil-8.5.12.jar%23137!/:?]
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762) ~[?:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.create(ItemStackListFactory.java:81) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.VanillaPlugin.registerIngredients(VanillaPlugin.java:194) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.registration.IngredientManagerBuilder.registerIngredients(IngredientManagerBuilder.java:54) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginCaller.callOnPlugins(PluginCaller.java:26) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginLoader.registerIngredients(PluginLoader.java:90) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.startup.JeiStarter.start(JeiStarter.java:125) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.transitionState(StartEventObserver.java:200) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.startIfReady(StartEventObserver.java:112) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.onRecipesUpdatedEvent(StartEventObserver.java:101) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328) ~[bus-8.0.5.jar%23156!/:?]
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.client.ClientHooks.onRecipesUpdated(ClientHooks.java:664) ~[neoforge-21.1.265-universal.jar%23484!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.multiplayer.ClientPacketListener.handleUpdateRecipes(ClientPacketListener.java:1506) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:32) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:13) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:27) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:148) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:122) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:111) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.runTick(Minecraft.java:1155) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.run(Minecraft.java:807) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[07Nov2026 00:07:48.837] [Render thread/ERROR] [mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory/]: Item Group crashed while building contents.Items from this group will be missing from the JEI ingredient list: Cobblemon: Evolution Items
+net.neoforged.fml.ModLoadingException: Loading errors encountered:
+	- Gravelmon (gravelmon) encountered an error while dispatching the net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent event
+	  java.lang.NoSuchFieldError: Class com.cobblemon.mod.common.CobblemonItems does not have member field 'com.cobblemon.mod.common.item.CobblemonItem DUBIOUS_DISC'
+
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModContainer.acceptEvent(ModContainer.java:181) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.lambda$postEvent$13(ModLoader.java:358) ~[loader-4.0.45.jar%23153!/:4.0]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModList.forEachModInOrder(ModList.java:174) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.postEvent(ModLoader.java:358) ~[loader-4.0.45.jar%23153!/:4.0]
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.event.EventHooks.onCreativeModeTabBuildContents(EventHooks.java:1134) ~[neoforge-21.1.265-universal.jar%23484!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents$mixinextras$wrapped$38(CreativeModeTab.java:145) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.mixinextras$bridge$buildContents$mixinextras$wrapped$38$39(CreativeModeTab.java) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.wrapMethod$zem000$modernfix$buildContentsIfChanged(CreativeModeTab.java:532) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.CreativeModeTab.buildContents(CreativeModeTab.java) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.lambda$create$2(ItemStackListFactory.java:100) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at MC-BOOTSTRAP/it.unimi.dsi.fastutil@8.5.12/it.unimi.dsi.fastutil.objects.ObjectArrayList$Spliterator.forEachRemaining(ObjectArrayList.java:955) ~[fastutil-8.5.12.jar%23137!/:?]
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762) ~[?:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory.create(ItemStackListFactory.java:81) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.plugins.vanilla.VanillaPlugin.registerIngredients(VanillaPlugin.java:194) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.registration.IngredientManagerBuilder.registerIngredients(IngredientManagerBuilder.java:54) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginCaller.callOnPlugins(PluginCaller.java:26) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.load.PluginLoader.registerIngredients(PluginLoader.java:90) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.library.startup.JeiStarter.start(JeiStarter.java:125) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.transitionState(StartEventObserver.java:200) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.startIfReady(StartEventObserver.java:112) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at TRANSFORMER/jei@19.70.0.469/mezz.jei.neoforge.startup.StartEventObserver.onRecipesUpdatedEvent(StartEventObserver.java:101) ~[jei-1.21.1-neoforge-19.70.0.469.jar%23642!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328) ~[bus-8.0.5.jar%23156!/:?]
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.client.ClientHooks.onRecipesUpdated(ClientHooks.java:664) ~[neoforge-21.1.265-universal.jar%23484!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.multiplayer.ClientPacketListener.handleUpdateRecipes(ClientPacketListener.java:1506) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:32) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket.handle(ClientboundUpdateRecipesPacket.java:13) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:27) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:148) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:122) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:111) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.runTick(Minecraft.java:1155) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.run(Minecraft.java:807) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[07Nov2026 00:07:49.756] [Render thread/WARN] [mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory/]: Item Group has no display items and no search tab display items. Items from this group will be missing from the JEI ingredient list. TM's - Custom
+[07Nov2026 00:07:49.778] [Render thread/WARN] [mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory/]: Item Group has no display items and no search tab display items. Items from this group will be missing from the JEI ingredient list. TR's - Custom
+[07Nov2026 00:07:51.312] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering ingredients: jei:minecraft took 3.231 seconds
+[07Nov2026 00:07:53.387] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Loaded 22982 spawn entries for 4904 species from Cobblemon runtime
+[07Nov2026 00:07:53.927] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Hid 459 spawn entries needing a mod that isn't installed
+[07Nov2026 00:07:54.642] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Loaded 8058 species from runtime API (1597 with drops, 3175 alternate forms, 0 cosmetic-skin duplicates skipped)
+[07Nov2026 00:07:54.712] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Filled 184 species fields from local files across 184 species (not carried by Cobblemon's species sync)
+[07Nov2026 00:07:55.035] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Parsed 2514 base + 1319 form evolutions
+[07Nov2026 00:07:55.172] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Read 6025 evolution edges from Cobblemon's evolution display sync
+[07Nov2026 00:07:55.288] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Merged 83 evolution edges from local files that Cobblemon's runtime didn't expose
+[07Nov2026 00:07:55.288] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Added 1 evolution edges from Cobblemon's evolution display sync
+[07Nov2026 00:07:55.350] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Loaded riding data for 1601 species (2159 mount entries)
+[07Nov2026 00:07:55.370] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Loaded 762 native TMs from Cobblemon runtime
+[07Nov2026 00:07:55.371] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] TM registry runtime read was partial (762/780); merged with jar cache
+[07Nov2026 00:07:55.381] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Loaded 316 marks from Cobblemon runtime
+[07Nov2026 00:07:55.673] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Derived 1222 herds covering 1331 species
+[07Nov2026 00:07:55.891] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Synthesized 18 fusion evolution edges from pokedex description text.
+[07Nov2026 00:07:56.381] [pool-43-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering ingredients: cobbledex-rei-emi-jei:jei_plugin is running and has taken 5.068 seconds so far
+[07Nov2026 00:08:01.381] [pool-43-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering ingredients: cobbledex-rei-emi-jei:jei_plugin is running and has taken 10.07 seconds so far
+[07Nov2026 00:08:06.568] [pool-43-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering ingredients: cobbledex-rei-emi-jei:jei_plugin is running and has taken 15.25 seconds so far
+[07Nov2026 00:08:07.035] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Backfilled 8 orphan evolution keys into speciesInfo
+[07Nov2026 00:08:07.042] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Scheduled recipe viewer verification (dataVersion=1)
+[07Nov2026 00:08:07.053] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Load complete (FULLY_LOADED): 8140 species (8051 with dex, 7070 with spawns [cobblemon], 3377 with evolutions [cobblemon], 0 with obtainment)
+[07Nov2026 00:08:11.149] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2515ms or 50 ticks behind
+[07Nov2026 00:08:11.384] [pool-43-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering ingredients: cobbledex-rei-emi-jei:jei_plugin is running and has taken 20.07 seconds so far
+[07Nov2026 00:08:16.381] [pool-43-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering ingredients: cobbledex-rei-emi-jei:jei_plugin is running and has taken 25.07 seconds so far
+[07Nov2026 00:08:21.381] [pool-43-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering ingredients: cobbledex-rei-emi-jei:jei_plugin is running and has taken 30.07 seconds so far
+[07Nov2026 00:08:21.897] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 22 fluids because it took too long!
+[07Nov2026 00:08:21.897] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 33.844 seconds. Amount: 22
+[07Nov2026 00:08:22.682] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] JEI: Registered 4889 Pokémon + 3116 form ingredients
+[07Nov2026 00:08:22.693] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering ingredients: cobbledex-rei-emi-jei:jei_plugin took 31.38 seconds
+[07Nov2026 00:08:22.694] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering ingredients took 34.61 seconds
+[07Nov2026 00:08:22.695] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering extra ingredients...
+[07Nov2026 00:08:22.702] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering extra ingredients took 6.775 milliseconds
+[07Nov2026 00:08:22.703] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering search ingredient aliases...
+[07Nov2026 00:08:23.000] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] JEI: Registered search aliases for 8005 Pokémon
+[07Nov2026 00:08:23.009] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Built 810 native TM disc entries
+[07Nov2026 00:08:23.036] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] JEI: Registered search aliases for 810 native TM discs
+[07Nov2026 00:08:23.036] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering search ingredient aliases: cobbledex-rei-emi-jei:jei_plugin took 331.3 milliseconds
+[07Nov2026 00:08:23.039] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering search ingredient aliases took 334.9 milliseconds
+[07Nov2026 00:08:23.099] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Mod Info...
+[07Nov2026 00:08:23.103] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Mod Info took 3.348 milliseconds
+[07Nov2026 00:08:23.167] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced search...
+[07Nov2026 00:08:23.169] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced search took 1.898 milliseconds
+[07Nov2026 00:08:23.174] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering categories...
+[07Nov2026 00:08:23.766] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: jei:minecraft took 591.4 milliseconds
+[07Nov2026 00:08:23.957] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobblemon:jei_plugin took 190.0 milliseconds
+[07Nov2026 00:08:28.890] [Worker-Main-15/ERROR] [net.minecraft.world.level.levelgen.structure.pools.JigsawPlacement/]: No starting jigsaw legendarymonuments:traditional_village/nonlegendary/start found in start pool legendarymonuments:traditional_village/nonlegendary/center
+[07Nov2026 00:08:28.974] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 5.018 seconds so far
+[07Nov2026 00:08:33.975] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 10.02 seconds so far
+[07Nov2026 00:08:37.398] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2714ms or 54 ticks behind
+[07Nov2026 00:08:38.975] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 15.02 seconds so far
+[07Nov2026 00:08:43.976] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 20.02 seconds so far
+[07Nov2026 00:08:45.906] [Cobblebase-template-scan/WARN] [net.minecraft.nbt.NbtUtils/]: Unable to read property: facing with value: up for blockstate: {Name:"mega_showdown:wishing_star_crystal",Properties:{facing:"up",waterlogged:"false"}}
+[07Nov2026 00:08:48.458] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 399 items because it took too long!
+[07Nov2026 00:08:48.458] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 26.561 seconds. Amount: 399
+[07Nov2026 00:08:48.460] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:08:48.460] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:08:48.977] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 25.02 seconds so far
+[07Nov2026 00:08:53.975] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 30.02 seconds so far
+[07Nov2026 00:08:58.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 35.02 seconds so far
+[07Nov2026 00:09:03.996] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 40.04 seconds so far
+[07Nov2026 00:09:08.975] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 45.02 seconds so far
+[07Nov2026 00:09:10.197] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:09:10.197] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 21.737 seconds. Amount: 1
+[07Nov2026 00:09:10.197] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:09:10.197] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:09:13.976] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 50.02 seconds so far
+[07Nov2026 00:09:18.976] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 55.02 seconds so far
+[07Nov2026 00:09:23.977] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 1.000 minutes so far
+[07Nov2026 00:09:28.976] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 1.084 minutes so far
+[07Nov2026 00:09:31.887] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:09:31.887] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 21.689 seconds. Amount: 1
+[07Nov2026 00:09:31.887] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:09:31.888] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:09:33.976] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 1.167 minutes so far
+[07Nov2026 00:09:38.976] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 1.250 minutes so far
+[07Nov2026 00:09:43.977] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 1.334 minutes so far
+[07Nov2026 00:09:48.977] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 1.417 minutes so far
+[07Nov2026 00:09:53.075] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:09:53.075] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 21.187 seconds. Amount: 1
+[07Nov2026 00:09:53.075] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:09:53.075] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:09:53.976] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 1.500 minutes so far
+[07Nov2026 00:09:54.803] [Render thread/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[07Nov2026 00:09:58.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 1.584 minutes so far
+[07Nov2026 00:10:03.976] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 1.667 minutes so far
+[07Nov2026 00:10:08.977] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 1.750 minutes so far
+[07Nov2026 00:10:13.762] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:10:13.762] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.687 seconds. Amount: 1
+[07Nov2026 00:10:13.762] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:10:13.762] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:10:13.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 1.834 minutes so far
+[07Nov2026 00:10:18.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 1.917 minutes so far
+[07Nov2026 00:10:23.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 2.000 minutes so far
+[07Nov2026 00:10:28.977] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 2.084 minutes so far
+[07Nov2026 00:10:33.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 2.167 minutes so far
+[07Nov2026 00:10:34.303] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:10:34.303] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.541 seconds. Amount: 1
+[07Nov2026 00:10:34.304] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:10:34.304] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:10:38.976] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 2.250 minutes so far
+[07Nov2026 00:10:43.977] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 2.334 minutes so far
+[07Nov2026 00:10:48.977] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 2.417 minutes so far
+[07Nov2026 00:10:53.977] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 2.500 minutes so far
+[07Nov2026 00:10:54.835] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:10:54.835] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.531 seconds. Amount: 1
+[07Nov2026 00:10:54.836] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:10:54.836] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:10:58.977] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 2.584 minutes so far
+[07Nov2026 00:11:03.979] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 2.667 minutes so far
+[07Nov2026 00:11:08.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 2.750 minutes so far
+[07Nov2026 00:11:13.977] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 2.834 minutes so far
+[07Nov2026 00:11:15.190] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:11:15.190] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.354 seconds. Amount: 1
+[07Nov2026 00:11:15.190] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:11:15.190] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:11:18.977] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 2.917 minutes so far
+[07Nov2026 00:11:23.979] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 3.000 minutes so far
+[07Nov2026 00:11:28.977] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 3.084 minutes so far
+[07Nov2026 00:11:33.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 3.167 minutes so far
+[07Nov2026 00:11:35.696] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:11:35.696] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.505 seconds. Amount: 1
+[07Nov2026 00:11:35.697] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:11:35.697] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:11:38.977] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 3.250 minutes so far
+[07Nov2026 00:11:43.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 3.334 minutes so far
+[07Nov2026 00:11:48.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 3.417 minutes so far
+[07Nov2026 00:11:53.979] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 3.500 minutes so far
+[07Nov2026 00:11:56.184] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:11:56.184] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.487 seconds. Amount: 1
+[07Nov2026 00:11:56.184] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:11:56.184] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:11:58.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 3.584 minutes so far
+[07Nov2026 00:12:03.979] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 3.667 minutes so far
+[07Nov2026 00:12:08.979] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 3.750 minutes so far
+[07Nov2026 00:12:13.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 3.834 minutes so far
+[07Nov2026 00:12:16.868] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:12:16.868] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.683 seconds. Amount: 1
+[07Nov2026 00:12:16.868] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:12:16.869] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:12:19.016] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 3.918 minutes so far
+[07Nov2026 00:12:23.979] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 4.000 minutes so far
+[07Nov2026 00:12:28.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 4.084 minutes so far
+[07Nov2026 00:12:33.998] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 4.167 minutes so far
+[07Nov2026 00:12:37.472] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:12:37.472] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.603 seconds. Amount: 1
+[07Nov2026 00:12:37.472] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:12:37.472] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:12:38.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 4.250 minutes so far
+[07Nov2026 00:12:43.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 4.334 minutes so far
+[07Nov2026 00:12:48.979] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 4.417 minutes so far
+[07Nov2026 00:12:54.001] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 4.501 minutes so far
+[07Nov2026 00:12:58.082] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:12:58.082] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.61 seconds. Amount: 1
+[07Nov2026 00:12:58.083] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:12:58.083] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:12:58.978] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 4.584 minutes so far
+[07Nov2026 00:13:03.979] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 4.667 minutes so far
+[07Nov2026 00:13:08.979] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 4.750 minutes so far
+[07Nov2026 00:13:13.980] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 4.834 minutes so far
+[07Nov2026 00:13:18.398] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:13:18.398] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.315 seconds. Amount: 1
+[07Nov2026 00:13:18.398] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:13:18.399] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:13:18.980] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 4.917 minutes so far
+[07Nov2026 00:13:23.980] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 5.000 minutes so far
+[07Nov2026 00:13:28.979] [pool-48-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin is running and has taken 5.084 minutes so far
+[07Nov2026 00:13:33.846] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] JEI categories registered (01_overview + 02_spawns + 03_evolution + 04_obtainment + 05_drops + 06_stats + 07_moves + 08_tm_recipes + 09_pokedex_info + 10_pokemon_description + 11_fossils + 12_type_chart + 13_natures + 15_jobs + 16_forms + 17_riding + 18_herds)
+[07Nov2026 00:13:33.846] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: cobbledex-rei-emi-jei:jei_plugin took 5.165 minutes
+[07Nov2026 00:13:33.894] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: oritech:jei_plugin took 24.40 milliseconds
+[07Nov2026 00:13:33.917] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: farm_and_charm:jei_plugin took 11.45 milliseconds
+[07Nov2026 00:13:33.936] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering categories took 5.179 minutes
+[07Nov2026 00:13:33.942] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering vanilla category extensions...
+[07Nov2026 00:13:33.954] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering vanilla category extensions: jei:minecraft took 12.01 milliseconds
+[07Nov2026 00:13:34.248] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering vanilla category extensions: sophisticatedbackpacks:default took 292.8 milliseconds
+[07Nov2026 00:13:34.755] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering vanilla category extensions: sophisticatedstorage:default took 506.3 milliseconds
+[07Nov2026 00:13:34.756] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering vanilla category extensions took 813.6 milliseconds
+[07Nov2026 00:13:34.760] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipe catalysts...
+[07Nov2026 00:13:34.772] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipe catalysts took 11.02 milliseconds
+[07Nov2026 00:13:34.773] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building recipe registry...
+[07Nov2026 00:13:34.901] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building recipe registry took 126.8 milliseconds
+[07Nov2026 00:13:34.908] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced plugins...
+[07Nov2026 00:13:35.103] [Render thread/INFO] [mezz.jei.library.load.registration.AdvancedRegistration/]: Added typed recipe manager plugin: class mezz.jei.library.plugins.vanilla.crafting.FireworkStarRecipeManagerPlugin
+[07Nov2026 00:13:35.107] [Render thread/INFO] [mezz.jei.library.load.registration.AdvancedRegistration/]: Added typed recipe manager plugin: class mezz.jei.library.plugins.vanilla.crafting.FireworkRocketRecipeManagerPlugin
+[07Nov2026 00:13:35.107] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering advanced plugins: jei:minecraft took 198.1 milliseconds
+[07Nov2026 00:13:35.110] [Render thread/INFO] [mezz.jei.library.load.registration.AdvancedRegistration/]: Added typed recipe manager plugin: class net.p3pp3rf1y.sophisticatedcore.compat.recipeviewers.jei.GroupedCraftingRecipeManagerPlugin
+[07Nov2026 00:13:35.111] [Render thread/INFO] [mezz.jei.library.load.registration.AdvancedRegistration/]: Added typed recipe manager plugin: class net.p3pp3rf1y.sophisticatedcore.compat.recipeviewers.jei.CraftingDisplayCatalogRecipeManagerPlugin
+[07Nov2026 00:13:35.113] [Render thread/INFO] [mezz.jei.library.load.registration.AdvancedRegistration/]: Added typed recipe manager plugin: class net.p3pp3rf1y.sophisticatedcore.compat.recipeviewers.jei.SmithingSpecRecipeManagerPlugin
+[07Nov2026 00:13:35.113] [Render thread/INFO] [mezz.jei.library.load.registration.AdvancedRegistration/]: Added typed recipe manager plugin: class net.p3pp3rf1y.sophisticatedcore.compat.recipeviewers.jei.GroupedCraftingRecipeManagerPlugin
+[07Nov2026 00:13:35.114] [Render thread/INFO] [mezz.jei.library.load.registration.AdvancedRegistration/]: Added typed recipe manager plugin: class net.p3pp3rf1y.sophisticatedcore.compat.recipeviewers.jei.CraftingDisplayCatalogRecipeManagerPlugin
+[07Nov2026 00:13:35.114] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced plugins took 205.5 milliseconds
+[07Nov2026 00:13:35.116] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes...
+[07Nov2026 00:13:37.213] [Render thread/INFO] [Enhanced Celestials 2: Core/]: [minecraft:overworld]: Lunar Event probability for "enhancedcelestials2defaultlunarevents:blood_moon" was set by highest priority lunar event probability "enhancedcelestials2defaultlunarevents:blood_moon" with priority 0.
+[07Nov2026 00:13:37.213] [Render thread/INFO] [Enhanced Celestials 2: Core/]: [minecraft:overworld]: Lunar Event probability for "enhancedcelestials2defaultlunarevents:blue_moon" was set by highest priority lunar event probability "enhancedcelestials2defaultlunarevents:blue_moon" with priority 0.
+[07Nov2026 00:13:37.214] [Render thread/INFO] [Enhanced Celestials 2: Core/]: [minecraft:overworld]: Lunar Event probability for "enhancedcelestials2defaultlunarevents:harvest_moon" was set by highest priority lunar event probability "enhancedcelestials2defaultlunarevents:harvest_moon" with priority 0.
+[07Nov2026 00:13:37.214] [Render thread/INFO] [Enhanced Celestials 2: Core/]: [minecraft:overworld]: Lunar Event probability for "enhancedcelestials2defaultlunarevents:super_blood_moon" was set by highest priority lunar event probability "enhancedcelestials2defaultlunarevents:super_blood_moon" with priority 0.
+[07Nov2026 00:13:37.214] [Render thread/INFO] [Enhanced Celestials 2: Core/]: [minecraft:overworld]: Lunar Event probability for "enhancedcelestials2defaultlunarevents:super_blue_moon" was set by highest priority lunar event probability "enhancedcelestials2defaultlunarevents:super_blue_moon" with priority 0.
+[07Nov2026 00:13:37.215] [Render thread/INFO] [Enhanced Celestials 2: Core/]: [minecraft:overworld]: Lunar Event probability for "enhancedcelestials2defaultlunarevents:super_harvest_moon" was set by highest priority lunar event probability "enhancedcelestials2defaultlunarevents:super_harvest_moon" with priority 0.
+[07Nov2026 00:13:37.215] [Render thread/INFO] [Enhanced Celestials 2: Core/]: [minecraft:overworld]: Lunar Event probability for "enhancedcelestials2defaultlunarevents:super_moon" was set by highest priority lunar event probability "enhancedcelestials2defaultlunarevents:super_moon" with priority 0.
+[07Nov2026 00:13:38.736] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:13:38.736] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.337 seconds. Amount: 1
+[07Nov2026 00:13:38.737] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:13:38.737] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:13:38.874] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: jei:minecraft took 3.758 seconds
+[07Nov2026 00:13:38.918] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: supplementaries:jei_plugin took 43.48 milliseconds
+[07Nov2026 00:13:38.996] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: cobblemon:jei_plugin took 78.03 milliseconds
+[07Nov2026 00:13:44.017] [pool-52-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: cobbledex-rei-emi-jei:jei_plugin is running and has taken 5.021 seconds so far
+[07Nov2026 00:13:49.018] [pool-52-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: cobbledex-rei-emi-jei:jei_plugin is running and has taken 10.02 seconds so far
+[07Nov2026 00:13:50.534] [Render thread/WARN] [cobbledex-rei-emi-jei/]: [CobbleDex] evolution/grotle_1 has an element taller than the 130px page budget near y=79 - cutting through it
+[07Nov2026 00:13:50.537] [Render thread/WARN] [cobbledex-rei-emi-jei/]: [CobbleDex] evolution/milcery_1 has an element taller than the 130px page budget near y=65 - cutting through it
+[07Nov2026 00:13:50.537] [Render thread/WARN] [cobbledex-rei-emi-jei/]: [CobbleDex] evolution/milcery_1 has an element taller than the 130px page budget near y=189 - cutting through it
+[07Nov2026 00:13:54.017] [pool-52-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: cobbledex-rei-emi-jei:jei_plugin is running and has taken 15.02 seconds so far
+[07Nov2026 00:13:59.027] [pool-52-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: cobbledex-rei-emi-jei:jei_plugin is running and has taken 20.03 seconds so far
+[07Nov2026 00:13:59.257] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:13:59.257] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.52 seconds. Amount: 1
+[07Nov2026 00:13:59.257] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:13:59.258] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:04.257] [pool-52-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: cobbledex-rei-emi-jei:jei_plugin is running and has taken 25.26 seconds so far
+[07Nov2026 00:14:09.046] [pool-52-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: cobbledex-rei-emi-jei:jei_plugin is running and has taken 30.05 seconds so far
+[07Nov2026 00:14:11.228] [Render thread/WARN] [cobbledex-rei-emi-jei/]: [CobbleDex] JEI parity guard found 1 issue(s): 11_fossils/fossils/mewtwo: duplicate recipe id
+[07Nov2026 00:14:11.476] [Render thread/WARN] [cobbledex-rei-emi-jei/]: [CobbleDex] JEI parity guard found 174 issue(s): 18_herds/herds/aromatisse-aromatisse-spritzee-x6: duplicate recipe id; 18_herds/herds/avalugg-avalugg-bergmite-x8: duplicate recipe id; 18_herds/herds/basculin-basculin-x8: duplicate recipe id; 18_herds/herds/bellossom-bellossom-gloom-oddish-x5: duplicate recipe id; 18_herds/herds/braviary-braviary-rufflet-x8: duplicate recipe id ... and 169 more
+[07Nov2026 00:14:11.580] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] JEI: All recipes registered (dataVersion=1)
+[07Nov2026 00:14:11.581] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: cobbledex-rei-emi-jei:jei_plugin took 32.58 seconds
+[07Nov2026 00:14:11.618] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: rechiseled:chiseling_plugin took 33.20 milliseconds
+[07Nov2026 00:14:11.665] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: chipped:jei took 22.31 milliseconds
+[07Nov2026 00:14:13.180] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: farmersdelight:jei_plugin took 1.515 seconds
+[07Nov2026 00:14:18.217] [pool-52-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: cobblemonintegrations:jei_plugin is running and has taken 5.036 seconds so far
+[07Nov2026 00:14:20.457] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: cobblemonintegrations:jei_plugin took 7.277 seconds
+[07Nov2026 00:14:20.472] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: oritech:jei_plugin took 11.52 milliseconds
+[07Nov2026 00:14:20.498] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: farm_and_charm:jei_plugin took 23.90 milliseconds
+[07Nov2026 00:14:20.499] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:14:20.499] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 21.241 seconds. Amount: 1
+[07Nov2026 00:14:20.499] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:20.499] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:20.547] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: sophisticatedstorage:default took 43.57 milliseconds
+[07Nov2026 00:14:22.784] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: jei:internal took 2.229 seconds
+[07Nov2026 00:14:22.784] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes took 47.67 seconds
+[07Nov2026 00:14:22.820] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes transfer handlers...
+[07Nov2026 00:14:22.834] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes transfer handlers took 12.98 milliseconds
+[07Nov2026 00:14:22.835] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building runtime...
+[07Nov2026 00:14:22.838] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering gui handlers...
+[07Nov2026 00:14:22.861] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering gui handlers: jei:gui took 13.69 milliseconds
+[07Nov2026 00:14:22.874] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering gui handlers took 35.49 milliseconds
+[07Nov2026 00:14:22.885] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Runtime...
+[07Nov2026 00:14:22.891] [Render thread/INFO] [mezz.jei.gui.startup.JeiGuiStarter/]: Starting JEI GUI
+[07Nov2026 00:14:22.896] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building ingredient list...
+[07Nov2026 00:14:23.615] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building ingredient list took 718.9 milliseconds
+[07Nov2026 00:14:23.615] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building ingredient filter...
+[07Nov2026 00:14:24.284] [Render thread/WARN] [mezz.jei.modshade.org.apache.lucene.internal.vectorization.VectorizationProvider/]: Java vector incubator module is not readable. For optimal vector performance, pass '--add-modules jdk.incubator.vector' to enable Vector API.
+[07Nov2026 00:14:27.987] [pool-55-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering Runtime: jei:neoforge_gui is running and has taken 5.100 seconds so far
+[07Nov2026 00:14:32.370] [Render thread/INFO] [mezz.jei.gui.ingredients.IngredientFilter/]: Adding 30507 ingredients
+[07Nov2026 00:14:32.542] [Render thread/INFO] [mezz.jei.gui.ingredients.IngredientFilter/]: Added 30507 ingredients
+[07Nov2026 00:14:32.546] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building ingredient filter took 8.930 seconds
+[07Nov2026 00:14:32.987] [pool-55-thread-1/ERROR] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering Runtime: jei:neoforge_gui is running and has taken 10.10 seconds so far
+[07Nov2026 00:14:33.215] [Render thread/WARN] [mezz.jei.library.recipes.PluginManager/]: Recipe registry plugin is slow, took 34.48 milliseconds. class mezz.jei.library.load.registration.TypedRecipeManagerPluginAdapter
+[07Nov2026 00:14:33.291] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering Runtime: jei:neoforge_gui took 10.40 seconds
+[07Nov2026 00:14:33.292] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Runtime took 10.41 seconds
+[07Nov2026 00:14:33.294] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building runtime took 10.46 seconds
+[07Nov2026 00:14:33.294] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime...
+[07Nov2026 00:14:33.295] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] JEI: Runtime captured
+[07Nov2026 00:14:33.297] [Render thread/INFO] [mezz.jei.library.ingredients.IngredientManager/]: Ingredients are being removed at runtime: 4 net.minecraft.world.item.ItemStack
+[07Nov2026 00:14:33.301] [Render thread/INFO] [mezz.jei.library.ingredients.IngredientManager/]: Ingredients are being removed at runtime: 1 net.minecraft.world.item.ItemStack
+[07Nov2026 00:14:33.302] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime took 7.952 milliseconds
+[07Nov2026 00:14:33.302] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Starting JEI took 6.755 minutes
+[07Nov2026 00:14:33.310] [Render thread/INFO] [catchrate-display/]: [CatchRateDisplay] Registered /catchrate command
+[07Nov2026 00:14:33.310] [Render thread/INFO] [Cobbledex/]: Registering NeoForge client commands
+[07Nov2026 00:14:33.470] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Minimap updated server level id: 1492198209 for world ResourceKey[minecraft:dimension / minecraft:overworld]
+[07Nov2026 00:14:33.499] [Render thread/INFO] [FTB Library/]: received server config settings for config: ftbteams-server
+[07Nov2026 00:14:33.586] [Render thread/INFO] [catchrate-display/]: [CatchRateDisplay] Registered /catchrate command
+[07Nov2026 00:14:33.586] [Render thread/INFO] [Cobbledex/]: Registering NeoForge client commands
+[07Nov2026 00:14:33.621] [Render thread/INFO] [catchrate-display/]: [CatchRateDisplay] Registered /catchrate command
+[07Nov2026 00:14:33.621] [Render thread/INFO] [Cobbledex/]: Registering NeoForge client commands
+[07Nov2026 00:14:33.744] [Render thread/INFO] [FTB Quests/]: Read 231487 bytes, 5243 objects
+[07Nov2026 00:14:33.783] [Render thread/INFO] [FTB Quests/]: received translation table en_us (with 1479 entries) from server
+[07Nov2026 00:14:33.909] [Render thread/INFO] [Moonlight/]: Overriding configs supplementaries-common.toml with synced configs (editable)
+[07Nov2026 00:14:33.969] [Render thread/INFO] [Moonlight/]: Synced supplementaries-common.toml configs
+[07Nov2026 00:14:33.971] [Render thread/INFO] [com.evandev.connectiblechains.CommonClass/]: Received connectiblechains config from server
+[07Nov2026 00:14:34.004] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] \nStreams Reflowing\nRivers and streams are now weaving across your world. Chunks may load a little slowly for the first few minutes, and when you explore quickly into fresh regions.\nIt also ships a very comprehensive config: detailed performance and quality options, plus a toggle for every single feature in the mod. Open it to tailor Streams Reflowing to your world and hardware.
+[07Nov2026 00:14:34.042] [Render thread/INFO] [lmps/]: Received 2 offset supports from server
+[07Nov2026 00:14:34.042] [Render thread/INFO] [lmps/]: Received 0 offset overrides from server
+[07Nov2026 00:14:34.073] [Render thread/INFO] [Moonlight/]: Overriding configs moonlight-common.toml with synced configs (editable)
+[07Nov2026 00:14:34.081] [Render thread/INFO] [Moonlight/]: Synced moonlight-common.toml configs
+[07Nov2026 00:14:34.088] [Render thread/INFO] [snownee.jade.Jade/]: Received config from the server: 
+[07Nov2026 00:14:34.216] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] You received a Partner Guide. Use it to learn partner care, or sneak-use it for the tracker.
+[07Nov2026 00:14:34.265] [Server thread/INFO] [de.keksuccino.fancymenu.networking.packets.handshake.ServerSideHandshakePacketLogic/]: [FANCYMENU] A client with FancyMenu installed joined the server: Pastel_Crows
+[07Nov2026 00:14:34.277] [Render thread/INFO] [ShulkerBoxTooltip Plugins/]: [ShulkerBoxTooltip Plugins] Registered 20 color keys for mod shulkerboxtooltip
+[07Nov2026 00:14:34.293] [Render thread/INFO] [ShulkerBoxTooltip/]: [ShulkerBoxTooltip] Handshake succeeded
+[07Nov2026 00:14:34.293] [Render thread/INFO] [ShulkerBoxTooltip/]: [ShulkerBoxTooltip] Server protocol version: 2.0
+[07Nov2026 00:14:35.294] [Render thread/WARN] [Iris/]: Error while parsing the block ID map entry for "block.10604":
+[07Nov2026 00:14:35.295] [Render thread/WARN] [Iris/]: - The block oritech:reactor_redstone_port has no property with the name lit, ignoring!
+[07Nov2026 00:14:35.295] [Render thread/WARN] [Iris/]: Error while parsing the block ID map entry for "block.10604":
+[07Nov2026 00:14:35.295] [Render thread/WARN] [Iris/]: - The block toms_storage:level_emitter has no property with the name lit, ignoring!
+[07Nov2026 00:14:35.295] [Render thread/WARN] [Iris/]: Error while parsing the block ID map entry for "block.10605":
+[07Nov2026 00:14:35.295] [Render thread/WARN] [Iris/]: - The block oritech:reactor_redstone_port has no property with the name lit, ignoring!
+[07Nov2026 00:14:35.295] [Render thread/WARN] [Iris/]: Error while parsing the block ID map entry for "block.10605":
+[07Nov2026 00:14:35.295] [Render thread/WARN] [Iris/]: - The block toms_storage:level_emitter has no property with the name lit, ignoring!
+[07Nov2026 00:14:35.404] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[07Nov2026 00:14:35.469] [Render thread/INFO] [ChunkBuilder/]: Started 10 worker threads
+[07Nov2026 00:14:36.180] [Render thread/WARN] [Sodium-VertexConsumerTracker/]: Class com.mojang.blaze3d.vertex.BufferBuilder does not support optimized vertex writing code paths, which may cause reduced rendering performance
+[07Nov2026 00:14:36.853] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: (Minimap) Detected main FBO: 165
+[07Nov2026 00:14:36.937] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Reloading radar icon resources...
+[07Nov2026 00:14:37.145] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Reloaded radar icon resources!
+[07Nov2026 00:14:37.219] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2881ms or 57 ticks behind
+[07Nov2026 00:14:38.371] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Cobblemon Legends Untold may use other mods to work. This is a one time reminder to check the Modrinth Page for any dependencies.
+[07Nov2026 00:14:38.377] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 17.878 seconds. Amount: 1
+[07Nov2026 00:14:38.408] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 136 advancements
+[07Nov2026 00:14:38.469] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 4.936 ms
+[07Nov2026 00:14:38.553] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 8.125 ms
+[07Nov2026 00:14:38.718] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:38.719] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:38.968] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 4.997 ms
+[07Nov2026 00:14:39.226] [Render thread/WARN] [patchouli/]: Recipe cobblemon:carbos (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.278] [Render thread/WARN] [patchouli/]: Recipe cobblemon:x_special_defence (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.278] [Render thread/WARN] [patchouli/]: Recipe cobblemon:pp_up (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.289] [Render thread/WARN] [patchouli/]: Recipe cobblemon:heal_powder (of type minecraft:smelting) not found
+[07Nov2026 00:14:39.313] [Render thread/WARN] [patchouli/]: Recipe cobblemon:ribbon_sweet (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.338] [Render thread/WARN] [patchouli/]: Recipe cobblemon:cracked_pot (of type minecraft:stonecutting) not found
+[07Nov2026 00:14:39.345] [Render thread/WARN] [patchouli/]: Recipe cobblemon:whipped_dream (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.351] [Render thread/WARN] [patchouli/]: Recipe cobblemon:hard_stone (of type minecraft:stonecutting) not found
+[07Nov2026 00:14:39.428] [Render thread/WARN] [patchouli/]: Recipe cobblemon:x_defence (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.429] [Render thread/WARN] [patchouli/]: Recipe cobblemon:star_sweet (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.437] [Render thread/WARN] [patchouli/]: Recipe cobblemon:love_sweet (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.445] [Render thread/WARN] [patchouli/]: Recipe cobblemon:protein (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.446] [Render thread/WARN] [patchouli/]: Recipe cobblemon:x_accuracy (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.452] [Render thread/WARN] [patchouli/]: Recipe cobblemon:max_revive (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.498] [Render thread/WARN] [patchouli/]: Recipe cobblemon:vivichoke_dip (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.505] [Render thread/WARN] [patchouli/]: Recipe cobblemon:remedy (of type minecraft:smelting) not found
+[07Nov2026 00:14:39.522] [Render thread/WARN] [patchouli/]: Recipe cobblemon:iron (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.537] [Render thread/WARN] [patchouli/]: Recipe cobblemon:clover_sweet (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.584] [Render thread/WARN] [patchouli/]: Recipe cobblemon:zinc (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.590] [Render thread/WARN] [patchouli/]: Recipe cobblemon:revive (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.597] [Render thread/WARN] [patchouli/]: Recipe cobblemon:x_attack (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.625] [Render thread/WARN] [patchouli/]: Recipe cobblemon:strawberry_sweet (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.632] [Render thread/WARN] [patchouli/]: Recipe cobblemon:guard_spec (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.670] [Render thread/WARN] [patchouli/]: Recipe cobblemon:pp_max (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.670] [Render thread/WARN] [patchouli/]: Recipe cobblemon:x_special_attack (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.689] [Render thread/WARN] [patchouli/]: Recipe cobblemon:x_speed (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.720] [Render thread/WARN] [patchouli/]: Recipe cobblemon:flower_sweet (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.752] [Render thread/WARN] [patchouli/]: Recipe cobblemon:calcium (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.770] [Render thread/WARN] [patchouli/]: Recipe cobblemon:dire_hit (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.771] [Render thread/WARN] [patchouli/]: Recipe cobblemon:never_melt_ice_using_stone (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.779] [Render thread/WARN] [patchouli/]: Recipe cobblemon:hp_up (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.779] [Render thread/WARN] [patchouli/]: Recipe cobblemon:unremarkable_teacup (of type minecraft:stonecutting) not found
+[07Nov2026 00:14:39.784] [Render thread/WARN] [patchouli/]: Recipe cobblemon:berry_sweet (of type minecraft:crafting) not found
+[07Nov2026 00:14:39.810] [Render thread/INFO] [ModernFix/]: Cleared 0 unneeded book NBT tags
+[07Nov2026 00:14:41.068] [Server thread/WARN] [net.minecraft.world.level.storage.loot.functions.SetItemDamageFunction/]: Couldn't set damage of loot item 1 minecraft:compass
+[07Nov2026 00:14:41.162] [Immersive Gateways Searcher/INFO] [net.conczin.immersive_gateways.Common/]: Structurify not detected, skipping compatibility check.
+[07Nov2026 00:14:42.810] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Recipe viewers verified current (dataVersion=1)
+[07Nov2026 00:14:42.810] [CatchRate-Preload/INFO] [catchrate-display/]: [CatchRate] Species registry TRUSTED (integrated server)
+[07Nov2026 00:14:42.871] [CatchRate-Preload/INFO] [catchrate-display/]: [CatchRate] Preload complete: 4957/4960 species resolved in 61ms (source=registry (integrated server), 0 indexed from files, 0 species_additions)
+[07Nov2026 00:14:42.871] [CatchRate-Preload/WARN] [catchrate-display/]: [CatchRate] 3 species have no resolvable catch rate and will display as unknown
+[07Nov2026 00:14:42.876] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[07Nov2026 00:14:42.900] [Render thread/INFO] [ChunkBuilder/]: Started 10 worker threads
+[07Nov2026 00:14:42.981] [Render thread/INFO] [de.keksuccino.fancymenu.networking.packets.handshake.ClientSideHandshakePacketLogic/]: [FANCYMENU] Connected to a server with FancyMenu installed: local_lan_world
+[07Nov2026 00:14:43.841] [Render thread/INFO] [com.leonardoinc22.shortgrass.client.render.GrassComputeAnimator/]: [grassiergrass] GPU compute Iris grass animation ready
+[07Nov2026 00:14:44.203] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0058 97 98 16 32 interpolated false false
+[07Nov2026 00:14:44.797] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 6.076 seconds. Amount: 1
+[07Nov2026 00:14:44.810] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:44.810] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:44.850] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0059 50 50 32 838 banded CPU
+[07Nov2026 00:14:45.170] [Render thread/INFO] [com.dreamdisplays.platform.client.net.ProtocolRouter/]: Protocol v2 negotiated (server protocol 11).
+[07Nov2026 00:14:45.580] [Render thread/INFO] [reactivemusic/]: [ReactiveMusic]: trying forceStopMusicOnInvalid: MAIN_MENU_
+[07Nov2026 00:14:45.580] [Render thread/INFO] [reactivemusic/]: [ReactiveMusic]: doing forceStopMusicOnInvalid: MAIN_MENU_
+[07Nov2026 00:14:45.811] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] No up-to-date cached Pokemon sprite atlas found - building automatically in the background
+[07Nov2026 00:14:45.813] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Building CobbleDex Pokemon sprite atlas...
+[07Nov2026 00:14:46.137] [Render thread/INFO] [com.leonardoinc22.shortgrass.client.render.GrassComputeAnimator/]: [grassiergrass] first Iris compute dispatch: vertices=82700, inGl=284, outGl=282
+[07Nov2026 00:14:46.138] [Render thread/INFO] [com.leonardoinc22.shortgrass.client.render.GrassDrawDispatcher/]: [grassiergrass] Iris compute frame: meshes=1, computeMeshes=1, dispatches=1
+[07Nov2026 00:14:46.323] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0060 on 1764 2205 80
+[07Nov2026 00:14:46.631] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 1.821 seconds. Amount: 1
+[07Nov2026 00:14:46.638] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:46.639] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:48.388] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 1.749 seconds. Amount: 1
+[07Nov2026 00:14:48.412] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:48.412] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:49.704] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 1.292 seconds. Amount: 1
+[07Nov2026 00:14:49.706] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:49.706] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:50.861] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 1.155 seconds. Amount: 1
+[07Nov2026 00:14:50.863] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 156 advancements
+[07Nov2026 00:14:50.868] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:50.868] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:51.654] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0048 PlateKey[cx=-11, cz=1] 0 0 0 7458 1764691 236
+[07Nov2026 00:14:51.654] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0049 PlateKey[cx=-11, cz=1] 6047 476 73692 11766 86
+[07Nov2026 00:14:51.672] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: [SR-NETHASH] plate PlateKey[cx=-11, cz=1] segs=5144 lakes=2 shape=ed0fc6545eb0d106
+[07Nov2026 00:14:52.069] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 1.2 seconds. Amount: 1
+[07Nov2026 00:14:52.070] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:52.070] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:53.041] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Sprites: 50/8100
+[07Nov2026 00:14:53.190] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 1.12 seconds. Amount: 1
+[07Nov2026 00:14:53.192] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:53.192] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:54.082] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.89 seconds. Amount: 1
+[07Nov2026 00:14:54.084] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:54.084] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:54.884] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Unable to play empty soundEvent: minecraft:entity.salmon.ambient
+[07Nov2026 00:14:54.884] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.8 seconds. Amount: 1
+[07Nov2026 00:14:54.888] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:54.888] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:55.652] [Render thread/WARN] [ModernFix/]: Time from main menu to in-game was 490.55643 seconds
+[07Nov2026 00:14:55.652] [Render thread/WARN] [ModernFix/]: Total time to load game and open world was 870.0404 seconds
+[07Nov2026 00:14:55.661] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.773 seconds. Amount: 1
+[07Nov2026 00:14:55.662] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:55.662] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:56.411] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.749 seconds. Amount: 1
+[07Nov2026 00:14:56.416] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:56.417] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:57.062] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Sprites: 100/8100
+[07Nov2026 00:14:57.157] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.74 seconds. Amount: 1
+[07Nov2026 00:14:57.159] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:57.159] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:57.592] [CatchRate-FileScan/INFO] [catchrate-display/]: [CatchRate] Indexed 4960 species and 935 species_additions from local files
+[07Nov2026 00:14:57.900] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.741 seconds. Amount: 1
+[07Nov2026 00:14:57.902] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:58.543] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.64 seconds. Amount: 1
+[07Nov2026 00:14:58.549] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:58.551] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:58.551] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:14:59.360] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.809 seconds. Amount: 1
+[07Nov2026 00:14:59.362] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:14:59.362] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:15:00.065] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.703 seconds. Amount: 1
+[07Nov2026 00:15:00.067] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:15:00.068] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:15:00.493] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Sprites: 150/8100
+[07Nov2026 00:15:00.753] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.685 seconds. Amount: 1
+[07Nov2026 00:15:00.755] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:15:00.755] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:15:01.427] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.672 seconds. Amount: 1
+[07Nov2026 00:15:01.431] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:15:01.431] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:15:01.962] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.531 seconds. Amount: 1
+[07Nov2026 00:15:01.965] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:15:01.965] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:15:02.073] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] No model for animon [], leaving it out of the atlas
+[07Nov2026 00:15:02.594] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.629 seconds. Amount: 1
+[07Nov2026 00:15:02.595] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:15:02.595] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:15:02.644] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: inventory_screen
+[07Nov2026 00:15:03.902] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 1.307 seconds. Amount: 1
+[07Nov2026 00:15:03.905] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:15:03.905] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:15:04.290] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Sprites: 200/8100
+[07Nov2026 00:15:04.473] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.568 seconds. Amount: 1
+[07Nov2026 00:15:04.476] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:15:04.476] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:15:05.037] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.56 seconds. Amount: 1
+[07Nov2026 00:15:05.039] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:15:05.039] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:15:05.665] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.625 seconds. Amount: 1
+[07Nov2026 00:15:05.668] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:15:06.321] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0058 98 97 16 32 interpolated false false
+[07Nov2026 00:15:06.331] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0059 50 50 32 385 banded CPU
+[07Nov2026 00:15:06.378] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.71 seconds. Amount: 1
+[07Nov2026 00:15:06.378] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.0 seconds. Amount: 0
+[07Nov2026 00:15:06.382] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:15:06.384] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:15:06.637] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0060 on 543 914 59
+[07Nov2026 00:15:06.973] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.589 seconds. Amount: 1
+[07Nov2026 00:15:06.975] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:15:06.975] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:15:07.031] [Render thread/WARN] [net.minecraft.client.renderer.texture.TextureManager/]: Failed to load texture: cobblemon:textures/pokemon/xenoverse/arcanine_mega.png
+java.io.FileNotFoundException: cobblemon:textures/pokemon/xenoverse/arcanine_mega.png
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.packs.resources.ResourceProvider.lambda$getResourceOrThrow$1(ResourceProvider.java:23) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.packs.resources.ResourceProvider.getResourceOrThrow(ResourceProvider.java:23) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/geckolib@4.9.3/software.bernie.geckolib.cache.texture.AnimatableTexture.load(AnimatableTexture.java:40) ~[geckolib-neoforge-1.21.1-4.9.3.jar%23609!/:4.9.3]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.texture.TextureManager.loadTexture(TextureManager.java:96) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.texture.TextureManager.register(TextureManager.java:68) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.texture.TextureManager.wrapOperation$eoo000$geckolib$replaceAnimatableTexture(TextureManager.java:2031) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.texture.TextureManager.getTexture(TextureManager.java:117) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.RenderStateShard$TextureStateShard.lambda$new$0(RenderStateShard.java:241) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.RenderStateShard.setupRenderState(RenderStateShard.java:37) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at MC-BOOTSTRAP/com.google.common@32.1.2-jre/com.google.common.collect.ImmutableList.forEach(ImmutableList.java:422) ~[guava-32.1.2-jre.jar%23117!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.RenderType$CompositeRenderType.lambda$new$1(RenderType.java:1227) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.RenderStateShard.setupRenderState(RenderStateShard.java:37) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.RenderType.redirect$zlk000$iris$redirectSetupRenderState(RenderType.java:2033) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.RenderType.draw(RenderType.java:1144) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.MultiBufferSource$BufferSource.endBatch(MultiBufferSource.java:96) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/immediatelyfast@1.6.15+1.21.1/net.raphimc.immediatelyfast.feature.core.BatchableBufferSource.drawDirect(BatchableBufferSource.java:185) ~[ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar%23630!/:?]
+	at TRANSFORMER/immediatelyfast@1.6.15+1.21.1/net.raphimc.immediatelyfast.feature.core.BatchableBufferSource.endBatch(BatchableBufferSource.java:152) ~[ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar%23630!/:?]
+	at TRANSFORMER/immediatelyfast@1.6.15+1.21.1/net.raphimc.immediatelyfast.feature.core.BatchableBufferSource.endLastBatch(BatchableBufferSource.java:129) ~[ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar%23630!/:?]
+	at TRANSFORMER/immediatelyfast@1.6.15+1.21.1/net.raphimc.immediatelyfast.feature.core.BatchableBufferSource.endBatch(BatchableBufferSource.java:140) ~[ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar%23630!/:?]
+	at TRANSFORMER/cobblemon@1.8.4+1.21.1/com.cobblemon.mod.common.client.gui.PokemonGuiUtilsKt.drawProfilePokemon$lambda$2(PokemonGuiUtilsKt.java:177) ~[Cobblemon-neoforge-1.8.4+1.21.1.jar%23536!/:?]
+	at TRANSFORMER/cobblemon@1.8.4+1.21.1/com.cobblemon.mod.common.client.render.models.blockbench.PosableModel.withLayerContext(PosableModel.java:253) ~[Cobblemon-neoforge-1.8.4+1.21.1.jar%23536!/:?]
+	at TRANSFORMER/cobblemon@1.8.4+1.21.1/com.cobblemon.mod.common.client.gui.PokemonGuiUtilsKt.drawProfilePokemon(PokemonGuiUtilsKt.java:175) ~[Cobblemon-neoforge-1.8.4+1.21.1.jar%23536!/:?]
+	at TRANSFORMER/cobblemon@1.8.4+1.21.1/com.cobblemon.mod.common.client.gui.PokemonGuiUtilsKt.drawProfilePokemon$default(PokemonGuiUtilsKt.java:78) ~[Cobblemon-neoforge-1.8.4+1.21.1.jar%23536!/:?]
+	at TRANSFORMER/cobblemon@1.8.4+1.21.1/com.cobblemon.mod.common.client.gui.PokemonGuiUtilsKt.drawProfilePokemon(PokemonGuiUtilsKt.java:59) ~[Cobblemon-neoforge-1.8.4+1.21.1.jar%23536!/:?]
+	at TRANSFORMER/cobblemon@1.8.4+1.21.1/com.cobblemon.mod.common.client.gui.PokemonGuiUtilsKt.drawProfilePokemon$default(PokemonGuiUtilsKt.java:42) ~[Cobblemon-neoforge-1.8.4+1.21.1.jar%23536!/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at TRANSFORMER/cobbledex_rei_emi_jei@2.32.14/com.cobbledex.IconCapture.drawProfile(IconCapture.java:142) ~[cobbledex-rei-emi-jei-neoforge-2.32.14.jar%23524!/:?]
+	at TRANSFORMER/cobbledex_rei_emi_jei@2.32.14/com.cobbledex.IconCapture.renderFrame(IconCapture.java:338) ~[cobbledex-rei-emi-jei-neoforge-2.32.14.jar%23524!/:?]
+	at TRANSFORMER/cobbledex_rei_emi_jei@2.32.14/com.cobbledex.IconCapture.captureSpecies(IconCapture.java:406) ~[cobbledex-rei-emi-jei-neoforge-2.32.14.jar%23524!/:?]
+	at TRANSFORMER/cobbledex_rei_emi_jei@2.32.14/com.cobbledex.PokemonSpriteAtlas.continueCapture(PokemonSpriteAtlas.java:452) ~[cobbledex-rei-emi-jei-neoforge-2.32.14.jar%23524!/:?]
+	at TRANSFORMER/cobbledex_rei_emi_jei@2.32.14/com.cobbledex.CobbleDexMod.tickClient(CobbleDexMod.java:69) ~[cobbledex-rei-emi-jei-neoforge-2.32.14.jar%23524!/:?]
+	at TRANSFORMER/cobbledex_rei_emi_jei@2.32.14/com.cobbledex.neoforge.CobbleDexNeoForgeClient.onClientTick(CobbleDexNeoForgeClient.kt:46) ~[cobbledex-rei-emi-jei-neoforge-2.32.14.jar%23524!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328) ~[bus-8.0.5.jar%23156!/:?]
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.client.ClientHooks.fireClientTickPost(ClientHooks.java:1077) ~[neoforge-21.1.265-universal.jar%23484!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.tick(Minecraft.java:1915) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.runTick(Minecraft.java:1161) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.run(Minecraft.java:807) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[07Nov2026 00:15:07.037] [Render thread/WARN] [net.minecraft.client.renderer.texture.TextureManager/]: Failed to load texture: cobblemon:textures/pokemon/xenoverse/arcanine_mega.png
+java.io.FileNotFoundException: cobblemon:textures/pokemon/xenoverse/arcanine_mega.png
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.packs.resources.ResourceProvider.lambda$getResourceOrThrow$1(ResourceProvider.java:23) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.packs.resources.ResourceProvider.getResourceOrThrow(ResourceProvider.java:23) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.texture.SimpleTexture$TextureImage.load(SimpleTexture.java:83) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.texture.SimpleTexture.getTextureImage(SimpleTexture.java:58) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.texture.SimpleTexture.load(SimpleTexture.java:29) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.texture.TextureManager.loadTexture(TextureManager.java:96) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.texture.TextureManager.register(TextureManager.java:68) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.texture.TextureManager.getTexture(TextureManager.java:118) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.RenderStateShard$TextureStateShard.lambda$new$0(RenderStateShard.java:241) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.RenderStateShard.setupRenderState(RenderStateShard.java:37) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at MC-BOOTSTRAP/com.google.common@32.1.2-jre/com.google.common.collect.ImmutableList.forEach(ImmutableList.java:422) ~[guava-32.1.2-jre.jar%23117!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.RenderType$CompositeRenderType.lambda$new$1(RenderType.java:1227) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.RenderStateShard.setupRenderState(RenderStateShard.java:37) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.RenderType.redirect$zlk000$iris$redirectSetupRenderState(RenderType.java:2033) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.RenderType.draw(RenderType.java:1144) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.MultiBufferSource$BufferSource.endBatch(MultiBufferSource.java:96) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/immediatelyfast@1.6.15+1.21.1/net.raphimc.immediatelyfast.feature.core.BatchableBufferSource.drawDirect(BatchableBufferSource.java:185) ~[ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar%23630!/:?]
+	at TRANSFORMER/immediatelyfast@1.6.15+1.21.1/net.raphimc.immediatelyfast.feature.core.BatchableBufferSource.endBatch(BatchableBufferSource.java:152) ~[ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar%23630!/:?]
+	at TRANSFORMER/immediatelyfast@1.6.15+1.21.1/net.raphimc.immediatelyfast.feature.core.BatchableBufferSource.endLastBatch(BatchableBufferSource.java:129) ~[ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar%23630!/:?]
+	at TRANSFORMER/immediatelyfast@1.6.15+1.21.1/net.raphimc.immediatelyfast.feature.core.BatchableBufferSource.endBatch(BatchableBufferSource.java:140) ~[ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar%23630!/:?]
+	at TRANSFORMER/cobblemon@1.8.4+1.21.1/com.cobblemon.mod.common.client.gui.PokemonGuiUtilsKt.drawProfilePokemon$lambda$2(PokemonGuiUtilsKt.java:177) ~[Cobblemon-neoforge-1.8.4+1.21.1.jar%23536!/:?]
+	at TRANSFORMER/cobblemon@1.8.4+1.21.1/com.cobblemon.mod.common.client.render.models.blockbench.PosableModel.withLayerContext(PosableModel.java:253) ~[Cobblemon-neoforge-1.8.4+1.21.1.jar%23536!/:?]
+	at TRANSFORMER/cobblemon@1.8.4+1.21.1/com.cobblemon.mod.common.client.gui.PokemonGuiUtilsKt.drawProfilePokemon(PokemonGuiUtilsKt.java:175) ~[Cobblemon-neoforge-1.8.4+1.21.1.jar%23536!/:?]
+	at TRANSFORMER/cobblemon@1.8.4+1.21.1/com.cobblemon.mod.common.client.gui.PokemonGuiUtilsKt.drawProfilePokemon$default(PokemonGuiUtilsKt.java:78) ~[Cobblemon-neoforge-1.8.4+1.21.1.jar%23536!/:?]
+	at TRANSFORMER/cobblemon@1.8.4+1.21.1/com.cobblemon.mod.common.client.gui.PokemonGuiUtilsKt.drawProfilePokemon(PokemonGuiUtilsKt.java:59) ~[Cobblemon-neoforge-1.8.4+1.21.1.jar%23536!/:?]
+	at TRANSFORMER/cobblemon@1.8.4+1.21.1/com.cobblemon.mod.common.client.gui.PokemonGuiUtilsKt.drawProfilePokemon$default(PokemonGuiUtilsKt.java:42) ~[Cobblemon-neoforge-1.8.4+1.21.1.jar%23536!/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at TRANSFORMER/cobbledex_rei_emi_jei@2.32.14/com.cobbledex.IconCapture.drawProfile(IconCapture.java:142) ~[cobbledex-rei-emi-jei-neoforge-2.32.14.jar%23524!/:?]
+	at TRANSFORMER/cobbledex_rei_emi_jei@2.32.14/com.cobbledex.IconCapture.renderFrame(IconCapture.java:338) ~[cobbledex-rei-emi-jei-neoforge-2.32.14.jar%23524!/:?]
+	at TRANSFORMER/cobbledex_rei_emi_jei@2.32.14/com.cobbledex.IconCapture.captureSpecies(IconCapture.java:406) ~[cobbledex-rei-emi-jei-neoforge-2.32.14.jar%23524!/:?]
+	at TRANSFORMER/cobbledex_rei_emi_jei@2.32.14/com.cobbledex.PokemonSpriteAtlas.continueCapture(PokemonSpriteAtlas.java:452) ~[cobbledex-rei-emi-jei-neoforge-2.32.14.jar%23524!/:?]
+	at TRANSFORMER/cobbledex_rei_emi_jei@2.32.14/com.cobbledex.CobbleDexMod.tickClient(CobbleDexMod.java:69) ~[cobbledex-rei-emi-jei-neoforge-2.32.14.jar%23524!/:?]
+	at TRANSFORMER/cobbledex_rei_emi_jei@2.32.14/com.cobbledex.neoforge.CobbleDexNeoForgeClient.onClientTick(CobbleDexNeoForgeClient.kt:46) ~[cobbledex-rei-emi-jei-neoforge-2.32.14.jar%23524!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%23156!/:?]
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328) ~[bus-8.0.5.jar%23156!/:?]
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.client.ClientHooks.fireClientTickPost(ClientHooks.java:1077) ~[neoforge-21.1.265-universal.jar%23484!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.tick(Minecraft.java:1915) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.runTick(Minecraft.java:1161) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.run(Minecraft.java:807) ~[client-1.21.1-20240808.144430-srg.jar%23483!/:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[07Nov2026 00:15:07.140] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0048 PlateKey[cx=2, cz=4] 0 0 0 1569 387148 246
+[07Nov2026 00:15:07.140] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0049 PlateKey[cx=2, cz=4] 1936 82 38 1898 1
+[07Nov2026 00:15:07.141] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: [SR-NETHASH] plate PlateKey[cx=2, cz=4] segs=537 lakes=0 shape=a58263d101585b75
+[07Nov2026 00:15:07.142] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0058 98 98 16 32 interpolated false false
+[07Nov2026 00:15:07.146] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0059 50 50 32 703 banded CPU
+[07Nov2026 00:15:07.307] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Sprites: 250/8100
+[07Nov2026 00:15:07.659] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.684 seconds. Amount: 1
+[07Nov2026 00:15:07.660] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:15:07.661] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:15:07.934] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0060 on 1473 1817 81
+[07Nov2026 00:15:08.364] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.703 seconds. Amount: 1
+[07Nov2026 00:15:08.368] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:15:08.378] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] JEI recipe area changed (pages built for 130, now 175) - rebuilding pages
+[07Nov2026 00:15:08.378] [Render thread/INFO] [cobbledex-rei-emi-jei/]: [CobbleDex] Scheduled recipe viewer verification (dataVersion=1)
+[07Nov2026 00:15:10.258] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0048 PlateKey[cx=1, cz=0] 0 0 0 3931 915001 232
+[07Nov2026 00:15:10.258] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0049 PlateKey[cx=1, cz=0] 5992 122 944 5049 15
+[07Nov2026 00:15:10.263] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: [SR-NETHASH] plate PlateKey[cx=1, cz=0] segs=6158 lakes=1 shape=bd9cd2f320c74062
+[07Nov2026 00:15:10.264] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0058 98 97 16 32 interpolated false false
+[07Nov2026 00:15:10.274] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0059 50 50 32 796 banded CPU
+[07Nov2026 00:15:11.166] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0060 on 1267 2071 61
+[07Nov2026 00:15:11.686] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0048 PlateKey[cx=3, cz=4] 0 0 0 1059 264242 249
+[07Nov2026 00:15:11.687] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0049 PlateKey[cx=3, cz=4] 1938 845 70 1868 3
+[07Nov2026 00:15:11.692] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: [SR-NETHASH] plate PlateKey[cx=3, cz=4] segs=1007 lakes=0 shape=d14cb5573f997bc8
+[07Nov2026 00:15:11.694] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0058 97 98 16 32 interpolated false false
+[07Nov2026 00:15:11.702] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0059 50 50 32 918 banded CPU
+[07Nov2026 00:15:12.409] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0060 on 2350 2451 96
+[07Nov2026 00:15:13.948] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0048 PlateKey[cx=-2, cz=0] 0 0 0 1208 294650 243
+[07Nov2026 00:15:13.948] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0049 PlateKey[cx=-2, cz=0] 2578 2184 612 1966 23
+[07Nov2026 00:15:13.949] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: [SR-NETHASH] plate PlateKey[cx=-2, cz=0] segs=1530 lakes=0 shape=2c67b803e2452fc4
+[07Nov2026 00:15:13.950] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0058 98 98 16 32 interpolated false false
+[07Nov2026 00:15:13.954] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0059 50 50 32 775 banded CPU
+[07Nov2026 00:15:15.171] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0060 on 1682 1995 84
+[07Nov2026 00:15:18.751] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0048 PlateKey[cx=-2, cz=-1] 0 0 0 4593 1049958 228
+[07Nov2026 00:15:18.751] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0049 PlateKey[cx=-2, cz=-1] 8635 9 3188 5448 36
+[07Nov2026 00:15:18.753] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: [SR-NETHASH] plate PlateKey[cx=-2, cz=-1] segs=3712 lakes=5 shape=95d07450b9e8220f
+[07Nov2026 00:15:18.753] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0058 97 97 16 32 interpolated false false
+[07Nov2026 00:15:18.757] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0059 50 50 32 979 banded CPU
+[07Nov2026 00:15:19.831] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0060 on 2296 2604 88
+[07Nov2026 00:15:20.511] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 28321ms or 566 ticks behind
+[07Nov2026 00:15:23.734] [Server thread/INFO] [CobbleLoots/]: Refreshed client data for 23 loot ball entities.
+[07Nov2026 00:15:24.177] [Immersive Gateways Searcher/INFO] [net.conczin.immersive_gateways.Common/]: Portal created in 43019 ms using 1 attempts
+[07Nov2026 00:15:27.740] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0048 PlateKey[cx=1, cz=1] 0 0 0 7797 1748863 224
+[07Nov2026 00:15:27.740] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0049 PlateKey[cx=1, cz=1] 16299 362 7174 9125 44
+[07Nov2026 00:15:27.742] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: [SR-NETHASH] plate PlateKey[cx=1, cz=1] segs=8076 lakes=12 shape=554714cec9ea7665
+[07Nov2026 00:15:27.743] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0058 98 98 16 32 interpolated false false
+[07Nov2026 00:15:27.746] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0059 50 50 32 553 banded CPU
+[07Nov2026 00:15:29.659] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0060 on 1215 1414 86
+[07Nov2026 00:15:29.976] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 fluids because it took too long!
+[07Nov2026 00:15:29.976] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 21.608 seconds. Amount: 1
+[07Nov2026 00:15:29.976] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.0 seconds. Amount: 0
+[07Nov2026 00:15:29.976] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:15:29.976] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:15:31.707] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0048 PlateKey[cx=1, cz=-2] 0 0 0 3400 796550 234
+[07Nov2026 00:15:31.707] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0049 PlateKey[cx=1, cz=-2] 5938 141 1765 4174 29
+[07Nov2026 00:15:31.708] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: [SR-NETHASH] plate PlateKey[cx=1, cz=-2] segs=4895 lakes=3 shape=c2e7c8e15721d215
+[07Nov2026 00:15:32.121] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0058 98 98 16 32 interpolated false false
+[07Nov2026 00:15:32.123] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0059 50 50 32 632 banded CPU
+[07Nov2026 00:15:33.442] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0060 on 1249 1617 77
+[07Nov2026 00:15:35.064] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0048 PlateKey[cx=-2, cz=-2] 0 0 0 2504 587391 234
+[07Nov2026 00:15:35.064] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0049 PlateKey[cx=-2, cz=-2] 3885 0 415 3470 10
+[07Nov2026 00:15:35.064] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: [SR-NETHASH] plate PlateKey[cx=-2, cz=-2] segs=1971 lakes=3 shape=c3116e271cd453c2
+[07Nov2026 00:15:35.072] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0058 98 98 16 32 interpolated false false
+[07Nov2026 00:15:35.074] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0059 50 50 32 777 banded CPU
+[07Nov2026 00:15:36.263] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0060 on 1441 2016 71
+[07Nov2026 00:15:37.104] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0048 PlateKey[cx=-1, cz=-2] 0 0 0 836 207768 248
+[07Nov2026 00:15:37.104] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0049 PlateKey[cx=-1, cz=-2] 1789 1222 183 1606 10
+[07Nov2026 00:15:37.104] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: [SR-NETHASH] plate PlateKey[cx=-1, cz=-2] segs=1214 lakes=0 shape=42dcae12298af5b3
+[07Nov2026 00:15:37.111] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0058 98 98 16 32 interpolated false false
+[07Nov2026 00:15:37.113] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0059 50 50 32 598 banded CPU
+[07Nov2026 00:15:37.341] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0060 on 1418 1537 92
+[07Nov2026 00:15:37.443] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0048 PlateKey[cx=0, cz=-2] 0 0 0 177 44225 249
+[07Nov2026 00:15:37.443] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: SR-D0049 PlateKey[cx=0, cz=-2] 377 1662 89 289 23
+[07Nov2026 00:15:37.443] [streamsreflowing-prefetch/INFO] [StreamsReflowing/]: [SR-NETHASH] plate PlateKey[cx=0, cz=-2] segs=0 lakes=0 shape=cbf29ce484222325
+[07Nov2026 00:15:50.588] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:15:50.588] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.612 seconds. Amount: 1
+[07Nov2026 00:15:50.588] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:15:50.588] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:16:11.027] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:16:11.027] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.439 seconds. Amount: 1
+[07Nov2026 00:16:11.028] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:16:11.028] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:16:31.759] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:16:31.759] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.731 seconds. Amount: 1
+[07Nov2026 00:16:31.759] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:16:52.376] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 fluids because it took too long!
+[07Nov2026 00:16:52.376] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 20.617 seconds. Amount: 1
+[07Nov2026 00:16:52.376] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 0.0 seconds. Amount: 0
+[07Nov2026 00:16:52.376] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:16:52.376] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:17:12.914] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:17:12.914] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.538 seconds. Amount: 1
+[07Nov2026 00:17:12.914] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:17:12.914] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:17:33.574] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:17:33.574] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.66 seconds. Amount: 1
+[07Nov2026 00:17:33.574] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:17:33.574] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:17:54.165] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:17:54.165] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.591 seconds. Amount: 1
+[07Nov2026 00:17:54.165] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:17:54.165] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:18:14.667] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:18:14.667] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.502 seconds. Amount: 1
+[07Nov2026 00:18:14.667] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:18:14.667] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:18:35.430] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:18:35.430] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 20.763 seconds. Amount: 1
+[07Nov2026 00:18:35.430] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:18:35.430] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:18:58.194] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3703ms or 74 ticks behind
+[07Nov2026 00:19:00.077] [ForkJoinPool.commonPool-worker-5/ERROR] [Inventory Particles/]: [Inventory Particles]: Skipping rendering of 1 items because it took too long!
+[07Nov2026 00:19:00.077] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Items took 24.647 seconds. Amount: 1
+[07Nov2026 00:19:00.077] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Batching item images...
+[07Nov2026 00:19:00.077] [ForkJoinPool.commonPool-worker-5/INFO] [Inventory Particles/]: [Inventory Particles/Client]: Fluids took 0.0 seconds. Amount: 0
+[07Nov2026 00:19:47.811] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 34618ms or 692 ticks behind

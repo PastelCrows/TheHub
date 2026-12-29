@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="hubnospin"
+version="1.0.0"
+displayName="Hub Reactive Music Spin Fix"
+description="Reactive Music's playback thread loops with no wait on the idle path, busy-spinning a core whenever no song is loaded. Parks 2ms at the top of each iteration. A port of Kewz's nospin fix."
+
+[[mixins]]
+config="hubnospin.mixins.json"
+
+[[dependencies.hubnospin]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.hubnospin]]
+modId="reactivemusic"
+type="optional"
+versionRange="[1.3,)"
+ordering="AFTER"
+side="BOTH"

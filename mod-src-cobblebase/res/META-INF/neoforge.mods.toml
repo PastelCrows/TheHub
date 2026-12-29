@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="hubcobblebase"
+version="1.0.0"
+displayName="Hub Cobblebase Growth Aura Restore"
+description="Cobblebase 1.3.0's Balance and Immersion pass nerfed the Growth Aura from a 3-second pulse to 30 seconds and from 2-16 crops per pulse down to 1-3. Unlike the cooldown and loot-count parts of that pass, these two numbers are compiled constants rather than data, so no config or datapack can reach them. Restores both to their 1.2.0 values."
+
+[[mixins]]
+config="hubcobblebase.mixins.json"
+
+[[dependencies.hubcobblebase]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.hubcobblebase]]
+modId="cobblebase"
+type="optional"
+versionRange="[2.0,)"
+ordering="AFTER"
+side="BOTH"

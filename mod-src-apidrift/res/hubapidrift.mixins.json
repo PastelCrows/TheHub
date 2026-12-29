@@ -1,0 +1,18 @@
+{
+  "required": false,
+  "package": "hubapidrift.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "_note": "require:0 on every injector. These target members that no longer exist in Cobblemon; if a future mod build is recompiled against the current API the instructions disappear and the redirect should quietly find nothing rather than fail the launch. BattleExtrasDamageMixin was removed once cobblemon_battle_extras was swapped to Kewz's +kewz.1.8.stage3 build, which already relocates the StrongBattleAIKt call - mixin_audit.py reported it NO POINT. Source kept in reference/removed-mixins/.",
+  "mixins": [
+    "CobblemonQuestsDexMixin",
+    "CobblemonTaskDexMixin",
+    "BattleTowerMoveMixin",
+    "BattleExtrasDisplayNameMixin",
+    "BattleTowerDispatchMixin",
+    "MythsForceSpawnMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

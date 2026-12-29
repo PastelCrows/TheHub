@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="hubraidtypes"
+version="1.0.0"
+displayName="Hub Raid Den Type Strip Fix"
+description="Cobblemon Raid Dens hardcodes the elemental type strip as 324px (18 icons at 18px) in its Jade and WTHIT tooltips. Gravels Extended Battles raises the type count to 31, so the strip is really 558 and the icons sample the wrong UVs. Derives the width from the type registry. A port of Kewz's sheetfix."
+
+[[mixins]]
+config="hubraidtypes.mixins.json"
+
+[[dependencies.hubraidtypes]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.hubraidtypes]]
+modId="cobblemon"
+type="required"
+versionRange="[1.8,1.9)"
+ordering="AFTER"
+side="BOTH"

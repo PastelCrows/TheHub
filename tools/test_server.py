@@ -25,7 +25,9 @@ the run from minutes to seconds. The data reload that matters happens either way
     python test_server.py --run --grep hubtmfilter
 """
 import glob
+import hashlib
 import io
+import json
 import os
 import re
 import shutil
@@ -74,6 +76,131 @@ PROFILES = {
         "from": "The Hub",
         "world": "chunkyctl",
         "seed": ["DistantHorizons-*.jar", "Chunky-NeoForge-*.jar"],
+    },
+    # Does overriding minecraft:normal with SkyblockBuilder's preset actually parse?
+    #
+    # The mod ships data/skyblockbuilder/worldgen/world_preset/skyblock.json containing only
+    # {"type": "skyblockbuilder:skyblock"}, which is NOT the vanilla WorldPreset shape (a
+    # `dimensions` map, no `type` field) - and the mod carries no mixin on the WorldPreset
+    # codec. Before shipping that body as minecraft:normal on four packs, prove it parses.
+    #
+    # sb-native boots with level-type set to the mod's OWN preset id. If that works, the
+    # registry read the file, which means the codec accepts the `type` form at all.
+    "sb-native": {
+        "from": "Skyblock",
+        "world": "sbnative",
+        "seed": ["SkyblockBuilder-*.jar"],
+        "level_type": "skyblockbuilder:skyblock",
+    },
+    # The Hub's own Default world type. Its menu tag says "Default is the only correct
+    # choice", but kubejs/data/.../world_preset/ was EMPTY - the preset existed only inside
+    # the unloaded datapacks/ folder, so Default actually produced a plain overworld while
+    # the void option had been removed from the menu. This proves the rescued preset works.
+    "hub-default": {
+        "from": "The Hub",
+        "world": "hubdefault",
+        # oneblock is needed too: hub/dimension/oneblock.json names the oneblock:oneblock
+        # chunk generator, and a dimension that fails to parse aborts the whole registry load.
+        "seed": ["kubejs-neoforge-*.jar", "rhino-*.jar", "architectury-*-neoforge.jar",
+                 "oneblock-*.jar"],
+        "kubejs": True,
+        "level_type": "minecraft:normal",
+        "dwell": 8,
+    },
+    # The whole Cobblemon pack, as it now stands. Structural validators pass, but they do
+    # not parse a single config - and this instance has taken 53 new config files, 4 new
+    # mods, 3.5 GB of resource packs and a shader set since its last known-good boot. A
+    # dedicated server reads server-side configs and all datapack/registry content, which is
+    # the part that fails loudly.
+    "cobblemon-full": {
+        "from": "Cobblemon NeoForge",
+        "world": "cbfull",
+        "seed": ["*.jar"],
+        "config_all": True,
+        "kubejs": True,
+        "dwell": 10,
+    },
+    # Item 30: does the jigsaw ASSEMBLY path trip over the four malformed `pool` strings?
+    #
+    # `hubworldgenfix` is built and shelved because the malformation - a bare `"minecraft:"`
+    # with an empty path, which `ResourceLocation.tryParse` rejects - proved inert on
+    # `/place template`: `StructureTemplate.load` keeps block-entity NBT as an opaque
+    # CompoundTag and only parses `pool` later, during assembly. UNPROVEN.md records that the
+    # assembly path was never reached because console stdin was unreliable.
+    #
+    # It no longer has to be: `--via-datapack` runs commands from a load function, which is the
+    # mechanism the Coliseum test already relies on. `/place structure` triggers full jigsaw
+    # assembly, so placing the two structures whose pools reference the bad pieces -
+    # `traditional_village/pagoda` (burned_tower_2/3/4) and `turnback_cave` (connectors, and
+    # its up/down variants) - exercises exactly the path that was untested.
+    #
+    # A clean run is evidence the shelving was right. An invalid-identifier error is the
+    # reproduction that would justify installing the mod.
+    "worldgen-jigsaw": {
+        "from": "Cobblemon NeoForge",
+        "world": "wgjigsaw",
+        "seed": ["legendarymonuments-*.jar", "architectury-*-neoforge.jar",
+                 "kotlinforforge-*.jar", "Cobblemon-neoforge-*.jar",
+                 "lithostitched-*.jar", "terrablender-*.jar", "glitchcore-*.jar",
+                 "resourcefullib-*.jar", "corgilib-*.jar"],
+        "dwell": 30,
+    },
+    # Does the standalone Gauntlet actually place its Coliseum on a fresh world?
+    #
+    # Everything about it was verified statically - the structure round-trips through the NBT
+    # writer, the script parses, the API names exist in the game jar - but none of that is the
+    # same as the server running it. Needs KubeJS (to load kubejs/data and server_scripts) and
+    # the instance's kubejs folder carried over.
+    "gauntlet-coliseum": {
+        "from": "The Gauntlet",
+        "world": "gcoliseum",
+        "seed": ["kubejs-neoforge-*.jar", "rhino-*.jar", "architectury-*-neoforge.jar"],
+        "kubejs": True,
+        "dwell": 25,
+    },
+    # Lost Cities does NOT use a world preset - lostcities-common.toml maps
+    # "minecraft:overworld=default", so the mod hooks the ordinary overworld. The only gap
+    # against the Hub is that the Hub's pocket uses minecraft:large_biomes. This checks that
+    # swapping the overworld noise settings does not stop the mod generating cities.
+    "lc-large": {
+        "from": "Lost Cities",
+        "world": "lclarge",
+        "seed": ["lostcities-*.jar"],
+        "level_type": "minecraft:normal",
+        # Behaviour driven by config needs the config, or the test measures the mod's
+        # DEFAULTS and not the pack. Without this the run looked like "large_biomes broke
+        # Lost Cities" when in fact no profile was mapped to the overworld at all.
+        "config": ["lostcities-common.toml", "lostcities-server.toml"],
+        "preset_override": {
+            "dimensions": {
+                "minecraft:overworld": {
+                    "type": "minecraft:overworld",
+                    "generator": {"type": "minecraft:noise",
+                                  "biome_source": {"type": "minecraft:multi_noise",
+                                                   "preset": "minecraft:overworld"},
+                                  "settings": "minecraft:large_biomes"}},
+                "minecraft:the_nether": {
+                    "type": "minecraft:the_nether",
+                    "generator": {"type": "minecraft:noise",
+                                  "biome_source": {"type": "minecraft:multi_noise",
+                                                   "preset": "minecraft:nether"},
+                                  "settings": "minecraft:nether"}},
+                "minecraft:the_end": {
+                    "type": "minecraft:the_end",
+                    "generator": {"type": "minecraft:noise",
+                                  "biome_source": {"type": "minecraft:the_end"},
+                                  "settings": "minecraft:end"}},
+            }
+        },
+    },
+    # sb-default is the real question: the same body installed AS minecraft:normal, with
+    # level-type left on minecraft:normal - exactly what a player clicking Default gets.
+    "sb-default": {
+        "from": "Skyblock",
+        "world": "sbdefault",
+        "seed": ["SkyblockBuilder-*.jar"],
+        "level_type": "minecraft:normal",
+        "preset_override": {"type": "skyblockbuilder:skyblock"},
     },
 }
 PROFILE = "tm"
@@ -152,7 +279,10 @@ def seed_mods(clear=True):
 def write_config():
     io.open(os.path.join(SERVER, "eula.txt"), "w", newline="\n").write("eula=true\n")
     io.open(os.path.join(SERVER, "server.properties"), "w", newline="\n").write(
-        "level-type=minecraft\\:flat\n"
+        # ":" must be escaped in a .properties value or the id truncates at the colon
+        "level-type="
+        + PROFILES[PROFILE].get("level_type", "minecraft:flat").replace(":", "\\:")
+        + "\n"
         "level-name=" + WORLD + "\n"
         "online-mode=false\n"
         "view-distance=4\n"
@@ -162,6 +292,100 @@ def write_config():
         "sync-chunk-writes=false\n"
         "motd=hub test server\n")
     io.open(os.path.join(SERVER, "user_jvm_args.txt"), "w", newline="\n").write("-Xmx4G\n")
+
+
+def seed_fingerprint():
+    """A stable id for the mod set this profile seeds, before dependency resolution."""
+    jars = sorted(os.path.basename(x) for x in os.listdir(os.path.join(SERVER, "mods"))
+                  if x.endswith(".jar"))
+    return hashlib.sha1(("|".join([PROFILE] + jars)).encode("utf-8")).hexdigest()[:16]
+
+
+def drop_world_if_seed_changed():
+    """Delete the profile's world when the seed set it was generated with has changed.
+
+    A world keeps the generator and registry contents it was created with. Reusing one across
+    a changed mod set produced 37 bogus "Unknown biome" errors once, because the world had been
+    generated while extra biome mods were present - the failure looks like a pack defect and is
+    actually stale test state. Cheaper to regenerate than to reason about.
+    """
+    world = os.path.join(SERVER, WORLD)
+    stamp = os.path.join(world, ".harness_seed")
+    now = seed_fingerprint()
+    if os.path.isdir(world):
+        was = ""
+        if os.path.isfile(stamp):
+            was = io.open(stamp, encoding="utf-8").read().strip()
+        if was != now:
+            shutil.rmtree(world, ignore_errors=True)
+            print("   seed set changed (%s -> %s) - deleted world %r"
+                  % (was or "unknown", now, WORLD))
+    os.makedirs(world, exist_ok=True)
+    io.open(stamp, "w", encoding="utf-8", newline="\n").write(now + "\n")
+
+
+def copy_profile_config():
+    """Carry config from the source instance into the test server."""
+    src = os.path.join(PRISM, "instances", PROFILES[PROFILE]["from"], "minecraft", "config")
+    if PROFILES[PROFILE].get("config_all"):
+        dst = os.path.join(SERVER, "config")
+        if os.path.isdir(dst):
+            shutil.rmtree(dst)
+        shutil.copytree(src, dst)
+        print("   whole config dir carried over (%d files)"
+              % sum(len(f) for _, _, f in os.walk(dst)))
+        return
+    names = PROFILES[PROFILE].get("config") or []
+    if not names:
+        return
+    dst = os.path.join(SERVER, "config")
+    os.makedirs(dst, exist_ok=True)
+    for n in names:
+        a = os.path.join(src, n)
+        if os.path.isfile(a):
+            shutil.copy2(a, os.path.join(dst, n))
+            print("   config carried over: " + n)
+        else:
+            print("   config MISSING in source instance: " + n)
+
+
+def copy_kubejs():
+    """Carry the source instance's kubejs folder in, so data and server_scripts load."""
+    if not PROFILES[PROFILE].get("kubejs"):
+        return
+    src = os.path.join(PRISM, "instances", PROFILES[PROFILE]["from"], "minecraft", "kubejs")
+    dst = os.path.join(SERVER, "kubejs")
+    if not os.path.isdir(src):
+        print("   kubejs MISSING in source instance: " + src)
+        return
+    if os.path.isdir(dst):
+        shutil.rmtree(dst)
+    # client_scripts are pointless on a dedicated server and only add load noise.
+    shutil.copytree(src, dst, ignore=shutil.ignore_patterns("client_scripts"))
+    print("   kubejs carried over (%s)" % ", ".join(sorted(os.listdir(dst))))
+
+
+def write_preset_override():
+    """Install a world_preset override as a datapack inside the world folder.
+
+    A dedicated server reads worldgen registries from datapacks BEFORE it creates the level,
+    so the folder can be pre-created and the pack is picked up on the very first boot. That is
+    what lets this test the DEFAULT path rather than a hand-picked world type.
+
+    pack_format 48 is the data value for 1.21.1, read from the game's own version.json.
+    """
+    ov = PROFILES[PROFILE].get("preset_override")
+    if not ov:
+        return None
+    root = os.path.join(SERVER, WORLD, "datapacks", "presetoverride")
+    d = os.path.join(root, "data", "minecraft", "worldgen", "world_preset")
+    os.makedirs(d, exist_ok=True)
+    io.open(os.path.join(root, "pack.mcmeta"), "w", encoding="utf-8", newline="\n").write(
+        '{"pack": {"pack_format": 48, "description": "world preset override test"}}\n')
+    io.open(os.path.join(d, "normal.json"), "w", encoding="utf-8", newline="\n").write(
+        json.dumps(ov, indent=2) + "\n")
+    print("   preset override datapack: " + root)
+    return root
 
 
 def missing_from_log(text):
@@ -209,7 +433,15 @@ def write_harness_datapack(commands):
 
 
 def run_once(timeout=420, commands=None):
+    # Rewrite server.properties EVERY run, not just on --setup. Without this a bare
+    # `--run --profile X` keeps the previous profile's level-name and level-type, so
+    # the harness quietly boots the OLD world and reports a pass for a test that never
+    # ran. Same family of fault as item 29 (world reused across seed sets).
     """Start the server, wait for it to be up or fail, stop it, return the log."""
+    write_config()
+    copy_profile_config()
+    copy_kubejs()
+    write_preset_override()
     if os.path.exists(LOG):
         os.remove(LOG)
     with io.open(LOG, "wb") as out:
@@ -242,7 +474,12 @@ def run_once(timeout=420, commands=None):
             except (OSError, ValueError):
                 break
             time.sleep(3)
-        time.sleep(4)
+    # Dwell AFTER startup, outside the `commands` branch. Gated on commands it never ran for
+    # a profile that sends none - which is every profile that tests something scheduled. The
+    # Coliseum places at ticks 40/100/200, i.e. up to 10s in, and the server was being stopped
+    # 1.4s after Done, so none of it had fired.
+    if proc.poll() is None:
+        time.sleep(PROFILES[PROFILE].get("dwell", 4))
     if proc.poll() is None:
         try:
             proc.stdin.write(b"stop\n")
@@ -290,9 +527,20 @@ def main():
         print("no test-server/ - install it first with the NeoForge installer")
         return 1
 
-    if setup:
-        write_config()
-        print("seeded mods: %d" % seed_mods())
+    # Seed on EVERY invocation, not only --setup.
+    #
+    # This is the same trap as write_config(): a bare `--run --profile X` used to keep the
+    # previous profile's jars, so the harness booted the wrong mod set and reported a
+    # confident pass. It really happened - an lc-large run came back "server started, 0
+    # errors" while the server was actually running SkyblockBuilder and no Lost Cities jar at
+    # all, which read as "large_biomes breaks Lost Cities".
+    #
+    # Seeding belongs HERE and not in run_once(): run_once is called once per dependency
+    # resolution round, and re-seeding each round would delete the dependencies the previous
+    # round just resolved.
+    write_config()
+    print("seeded mods: %d" % seed_mods())
+    drop_world_if_seed_changed()
 
     for i, a in enumerate(sys.argv):
         if a == "--add" and i + 1 < len(sys.argv):

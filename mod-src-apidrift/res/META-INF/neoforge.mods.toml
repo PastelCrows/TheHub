@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="hubapidrift"
+version="1.0.0"
+displayName="Hub Cobblemon API Drift Fixes"
+description="Cobblemon Quests is compiled against PokedexEntryProgress.CAUGHT and .ENCOUNTERED, which Cobblemon 1.8.x renamed to OWNED and SEEN. Those reads are NoSuchFieldErrors waiting to happen. Redirects them to the current constants. Also redirects Battle Tower's 11-argument MoveTemplate constructor call to the 12-argument one Cobblemon 1.8.2 introduced, which is otherwise a NoSuchMethodError."
+
+[[mixins]]
+config="hubapidrift.mixins.json"
+
+[[dependencies.hubapidrift]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.hubapidrift]]
+modId="cobblemon"
+type="required"
+versionRange="[1.8,1.9)"
+ordering="AFTER"
+side="BOTH"

@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "package": "hubmoveweight.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "_required_note": "false so the pack still loads if Mega Showdown is ever removed. The mixin targets it by string name, so nothing here needs that mod present to compile or to boot.",
+  "mixins": [
+    "NewMoveMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

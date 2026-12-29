@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "hublure:block/lure_beacon_side",
+    "down": "hublure:block/lure_beacon_side",
+    "up": "hublure:block/lure_beacon_top",
+    "north": "hublure:block/lure_beacon_side",
+    "east": "hublure:block/lure_beacon_side",
+    "south": "hublure:block/lure_beacon_side",
+    "west": "hublure:block/lure_beacon_side"
+  }
+}

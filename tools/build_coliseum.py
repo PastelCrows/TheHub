@@ -40,8 +40,23 @@ from nbt import Int
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-MC = r"C:\Users\Fejcr\AppData\Roaming\PrismLauncher\instances\The Hub\minecraft"
-D = os.path.join(MC, "kubejs", "data", "hub")
+# Which instance and namespace to build into. This was hardcoded to The Hub, which is why the
+# STANDALONE Gauntlet never got an arena - the tool had no way to target it.
+#
+#   python build_coliseum.py                                       # The Hub -> hub:coliseum
+#   python build_coliseum.py --instance "The Gauntlet" --ns gauntlet
+PRISM = os.path.expandvars(os.path.join("%APPDATA%", "PrismLauncher", "instances"))
+_inst, _ns = "The Hub", "hub"
+if "--instance" in sys.argv:
+    _inst = sys.argv[sys.argv.index("--instance") + 1]
+if "--ns" in sys.argv:
+    _ns = sys.argv[sys.argv.index("--ns") + 1]
+MC = os.path.join(PRISM, _inst, "minecraft")
+if not os.path.isdir(MC):
+    print("no such instance: " + MC)
+    raise SystemExit(1)
+D = os.path.join(MC, "kubejs", "data", _ns)
+print("building into %s   (%s:coliseum)\n" % (D, _ns))
 
 R_FLOOR = 20          # arena floor radius (octagon)
 WALL_H = 6            # arena wall height above the floor
@@ -263,8 +278,9 @@ print("\n   centre 5x5 standable and clear of cover: %s" % centre_clear)
 assert centre_clear, "the gateway spawn area is obstructed"
 assert cand, "no standable arrival cell found"
 
-io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "coliseum_place.txt"),
+io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                     "coliseum_place_%s.txt" % _ns),
         "w", encoding="utf-8").write("%d %d %d\n%d %d %d\n%d\n"
                                      % (CORNER[0], CORNER[1], CORNER[2],
                                         cand[0], cand[1], cand[2], R_OUT))
-print("\nwrote coliseum_place.txt (corner, arrival, radius)")
+print("\nwrote coliseum_place_%s.txt (corner, arrival, radius)" % _ns)

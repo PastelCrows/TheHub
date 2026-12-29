@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="hubmoveweight"
+version="1.0.0"
+displayName="Hub Move Weight Fix"
+description="Mega Showdown's datapack move loader defaulted MoveTemplate's AI selection weight to 0, so every custom move defined by a datapack was never chosen by a wild or trainer Pokemon. Cobblemon's own loader defaults the same field to 50; this makes the datapack path agree. A port of Kewz's preservation fix."
+
+[[mixins]]
+config="hubmoveweight.mixins.json"
+
+[[dependencies.hubmoveweight]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.hubmoveweight]]
+modId="mega_showdown"
+type="optional"
+versionRange="[1.0,)"
+ordering="AFTER"
+side="BOTH"

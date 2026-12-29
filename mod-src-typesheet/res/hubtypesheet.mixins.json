@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "hubtypesheet.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "_client_note": "renderMoveSlot is a HUD renderer, so this mixin is client-only. Listing it under 'client' rather than 'mixins' keeps a dedicated server from trying to apply it against a class it will never load.",
+  "client": [
+    "MoveSlotsRenderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
